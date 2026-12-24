@@ -129,18 +129,37 @@
         .picto-wrapper:hover {
             border-color: #818cf8;
         }
-
+/*
         .picto-box {
             font-family: 'DynamicPictogramFont', sans-serif;
-            font-size: 12rem;
+            font-size: 4rem;
             color: #4338ca;
-            height: 3.5rem;
+            height: 10.5rem;
             display: flex;
             align-items: center;
             justify-content: center;
             min-width: 50px;
             user-select: none;
-        }
+        }*/
+		
+		.picto-box {
+			font-family: 'DynamicPictogramFont', sans-serif;
+			font-size: 4rem;
+			color: #4338ca;
+          
+
+			width: auto;
+			height: auto;
+			min-width: 8rem;
+			min-height: 8rem;
+
+			display: flex;
+			align-items: center;
+			justify-content: center;
+
+			line-height: 1;
+			user-select: none;
+		}
 
         .picto-label {
             font-size: 0.75rem;
@@ -275,16 +294,27 @@
 
                     const pictoBox = document.createElement('div');
                     pictoBox.className = 'picto-box';
+                   
 
                     const labelBox = document.createElement('span');
                     labelBox.className = 'picto-label';
                     labelBox.textContent = token;
 
-                    let activeChar = options.length > 0 ? String.fromCodePoint(parseInt(options[0], 16)) : token; 
+                    let activeChar =token; 
+                    if (options.length  > 0) {
+                        
+                        pictoBox.style.fontSize="30rem";
+                        activeChar=String.fromCodePoint(parseInt(options[0], 16)); 
+                    }
+                    else{
+                         pictoBox.style.fontSize="4rem";
+                        activeChar=token;
+                    }
                     let activeTitle = options.length > 0 && optionTitles.length > 0 ? optionTitles[0] : token;
 
                     pictoBox.textContent = activeChar;
                     pictoBox.title = activeTitle;
+                    labelBox.textContent+="("+activeTitle+")";
 
                     wrapper.appendChild(pictoBox);
                     wrapper.appendChild(labelBox);
@@ -304,6 +334,7 @@
                                 pictoBox.textContent = optBtn.textContent;
                                 pictoBox.title = optionTitles[p] || '' ;
                                 pictoBox.value=p;
+                                 labelBox.textContent=optionTitles[p];
                             };
                             dropdown.appendChild(optBtn);
 
