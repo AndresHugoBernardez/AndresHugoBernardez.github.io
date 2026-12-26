@@ -1,46 +1,1422 @@
 {
-  "apretarse": {
+  "alemania": {
     "codigos": [
-      "E6A2"
+      "E001",
+      "E000"
     ],
     "tags": [
-      "apretarse el cinturón"
+      "Alemania",
+      "Alemania 2"
     ]
   },
-  "cinturón": {
+  "alfonsín": {
     "codigos": [
-      "E6A2",
-      "E1FF"
+      "E002"
     ],
     "tags": [
-      "apretarse el cinturón",
-      "cinturón"
+      "Alfonsín"
     ]
   },
-  "mano": {
+  "américa": {
     "codigos": [
-      "E6A3"
+      "E008",
+      "E007",
+      "E003",
+      "E004",
+      "E005",
+      "E006"
     ],
     "tags": [
-      "mano a mano_a mano"
+      "América",
+      "América del Sur_Sudamérica",
+      "América Central 2",
+      "América Latina 2",
+      "América del Norte 2",
+      "América del Sur 2"
     ]
   },
-  "nariz": {
+  "central": {
     "codigos": [
-      "E6A4",
-      "E483"
+      "E003"
     ],
     "tags": [
-      "nariz parada",
-      "nariz"
+      "América Central 2"
     ]
   },
-  "parada": {
+  "latina": {
     "codigos": [
-      "E6A4"
+      "E004"
     ],
     "tags": [
-      "nariz parada"
+      "América Latina 2"
+    ]
+  },
+  "norte": {
+    "codigos": [
+      "E493",
+      "E005"
+    ],
+    "tags": [
+      "norte",
+      "América del Norte 2"
+    ]
+  },
+  "sur": {
+    "codigos": [
+      "E5E7",
+      "E006",
+      "E007",
+      "E092"
+    ],
+    "tags": [
+      "sur",
+      "América del Sur 2",
+      "América del Sur_Sudamérica",
+      "Tierra del Fuego, Antártida Argentina e Islas del Atlántico Sur"
+    ]
+  },
+  "sudamérica": {
+    "codigos": [
+      "E007"
+    ],
+    "tags": [
+      "América del Sur_Sudamérica"
+    ]
+  },
+  "antártida": {
+    "codigos": [
+      "E009",
+      "E092"
+    ],
+    "tags": [
+      "Antártida Argentina",
+      "Tierra del Fuego, Antártida Argentina e Islas del Atlántico Sur"
+    ]
+  },
+  "argentina": {
+    "codigos": [
+      "E00B",
+      "E009",
+      "E092"
+    ],
+    "tags": [
+      "Argentina",
+      "Antártida Argentina",
+      "Tierra del Fuego, Antártida Argentina e Islas del Atlántico Sur"
+    ]
+  },
+  "arabia": {
+    "codigos": [
+      "E00A"
+    ],
+    "tags": [
+      "Arabia"
+    ]
+  },
+  "asia": {
+    "codigos": [
+      "E00C"
+    ],
+    "tags": [
+      "Asia 2"
+    ]
+  },
+  "australia": {
+    "codigos": [
+      "E00E",
+      "E00D"
+    ],
+    "tags": [
+      "Australia",
+      "Australia 2"
+    ]
+  },
+  "austria": {
+    "codigos": [
+      "E010",
+      "E00F"
+    ],
+    "tags": [
+      "Austria",
+      "Austria 2"
+    ]
+  },
+  "belgrano": {
+    "codigos": [
+      "E011"
+    ],
+    "tags": [
+      "Belgrano"
+    ]
+  },
+  "belice": {
+    "codigos": [
+      "E012"
+    ],
+    "tags": [
+      "Belice 2"
+    ]
+  },
+  "bielorrusia": {
+    "codigos": [
+      "E013"
+    ],
+    "tags": [
+      "Bielorrusia 2"
+    ]
+  },
+  "boca": {
+    "codigos": [
+      "E17A",
+      "E014"
+    ],
+    "tags": [
+      "boca",
+      "Boca-Juniors"
+    ]
+  },
+  "juniors": {
+    "codigos": [
+      "E014"
+    ],
+    "tags": [
+      "Boca-Juniors"
+    ]
+  },
+  "bolivia": {
+    "codigos": [
+      "E016",
+      "E015"
+    ],
+    "tags": [
+      "Bolivia",
+      "Bolivia 2"
+    ]
+  },
+  "brasil": {
+    "codigos": [
+      "E018",
+      "E017"
+    ],
+    "tags": [
+      "Brasil",
+      "Brasil 2"
+    ]
+  },
+  "buenos": {
+    "codigos": [
+      "E019",
+      "E01F"
+    ],
+    "tags": [
+      "Buenos Aires",
+      "Capital Federal_Buenos Aires"
+    ]
+  },
+  "aires": {
+    "codigos": [
+      "E019",
+      "E01F"
+    ],
+    "tags": [
+      "Buenos Aires",
+      "Capital Federal_Buenos Aires"
+    ]
+  },
+  "bulgaria": {
+    "codigos": [
+      "E01A"
+    ],
+    "tags": [
+      "Bulgaria 2"
+    ]
+  },
+  "bélgica": {
+    "codigos": [
+      "E01B"
+    ],
+    "tags": [
+      "Bélgica"
+    ]
+  },
+  "c": {
+    "codigos": [
+      "E01C",
+      "E01D"
+    ],
+    "tags": [
+      "C.A.D.E.S",
+      "C.A.S"
+    ]
+  },
+  "d": {
+    "codigos": [
+      "E01C"
+    ],
+    "tags": [
+      "C.A.D.E.S"
+    ]
+  },
+  "s": {
+    "codigos": [
+      "E01C",
+      "E01D"
+    ],
+    "tags": [
+      "C.A.D.E.S",
+      "C.A.S"
+    ]
+  },
+  "canadá": {
+    "codigos": [
+      "E01E"
+    ],
+    "tags": [
+      "Canadá"
+    ]
+  },
+  "capital": {
+    "codigos": [
+      "E01F"
+    ],
+    "tags": [
+      "Capital Federal_Buenos Aires"
+    ]
+  },
+  "federal": {
+    "codigos": [
+      "E01F"
+    ],
+    "tags": [
+      "Capital Federal_Buenos Aires"
+    ]
+  },
+  "caribe": {
+    "codigos": [
+      "E020"
+    ],
+    "tags": [
+      "Caribe 2"
+    ]
+  },
+  "castro": {
+    "codigos": [
+      "E021"
+    ],
+    "tags": [
+      "Castro"
+    ]
+  },
+  "catamarca": {
+    "codigos": [
+      "E022"
+    ],
+    "tags": [
+      "Catamarca"
+    ]
+  },
+  "cerro": {
+    "codigos": [
+      "E023"
+    ],
+    "tags": [
+      "Cerro Catedral"
+    ]
+  },
+  "catedral": {
+    "codigos": [
+      "E023"
+    ],
+    "tags": [
+      "Cerro Catedral"
+    ]
+  },
+  "chaco": {
+    "codigos": [
+      "E024"
+    ],
+    "tags": [
+      "Chaco"
+    ]
+  },
+  "checoslovaquia": {
+    "codigos": [
+      "E026",
+      "E025"
+    ],
+    "tags": [
+      "Checoslovaquia",
+      "Checoslovaquia 2"
+    ]
+  },
+  "chile": {
+    "codigos": [
+      "E028",
+      "E027"
+    ],
+    "tags": [
+      "Chile",
+      "Chile 2"
+    ]
+  },
+  "china": {
+    "codigos": [
+      "E029"
+    ],
+    "tags": [
+      "China 2"
+    ]
+  },
+  "chubut": {
+    "codigos": [
+      "E02A"
+    ],
+    "tags": [
+      "Chubut"
+    ]
+  },
+  "ciencias": {
+    "codigos": [
+      "E559",
+      "E02B"
+    ],
+    "tags": [
+      "química_ciencias",
+      "Ciencias naturales"
+    ]
+  },
+  "naturales": {
+    "codigos": [
+      "E02B"
+    ],
+    "tags": [
+      "Ciencias naturales"
+    ]
+  },
+  "colombia": {
+    "codigos": [
+      "E02C"
+    ],
+    "tags": [
+      "Colombia"
+    ]
+  },
+  "colón": {
+    "codigos": [
+      "E02D"
+    ],
+    "tags": [
+      "Colón"
+    ]
+  },
+  "corea": {
+    "codigos": [
+      "E02E"
+    ],
+    "tags": [
+      "Corea 2"
+    ]
+  },
+  "corrientes": {
+    "codigos": [
+      "E02F"
+    ],
+    "tags": [
+      "Corrientes"
+    ]
+  },
+  "costa": {
+    "codigos": [
+      "E030"
+    ],
+    "tags": [
+      "Costa Rica 2"
+    ]
+  },
+  "rica": {
+    "codigos": [
+      "E584",
+      "E585",
+      "E030"
+    ],
+    "tags": [
+      "rico_rica_privado",
+      "rico_rica_sabroso_sabrosa",
+      "Costa Rica 2"
+    ]
+  },
+  "cuba": {
+    "codigos": [
+      "E031"
+    ],
+    "tags": [
+      "Cuba 2"
+    ]
+  },
+  "córdoba": {
+    "codigos": [
+      "E032"
+    ],
+    "tags": [
+      "Córdoba"
+    ]
+  },
+  "dinamarca": {
+    "codigos": [
+      "E033"
+    ],
+    "tags": [
+      "Dinamarca"
+    ]
+  },
+  "ecuador": {
+    "codigos": [
+      "E034"
+    ],
+    "tags": [
+      "Ecuador 2"
+    ]
+  },
+  "egipto": {
+    "codigos": [
+      "E035"
+    ],
+    "tags": [
+      "Egipto 2"
+    ]
+  },
+  "bolsón": {
+    "codigos": [
+      "E036"
+    ],
+    "tags": [
+      "El Bolsón"
+    ]
+  },
+  "salvador": {
+    "codigos": [
+      "E037"
+    ],
+    "tags": [
+      "El Salvador 2"
+    ]
+  },
+  "ríos": {
+    "codigos": [
+      "E038"
+    ],
+    "tags": [
+      "Entre Ríos"
+    ]
+  },
+  "escocia": {
+    "codigos": [
+      "E039"
+    ],
+    "tags": [
+      "Escocia"
+    ]
+  },
+  "españa": {
+    "codigos": [
+      "E03B",
+      "E03A"
+    ],
+    "tags": [
+      "España",
+      "España 2"
+    ]
+  },
+  "esquel": {
+    "codigos": [
+      "E03C"
+    ],
+    "tags": [
+      "Esquel"
+    ]
+  },
+  "estados": {
+    "codigos": [
+      "E03D",
+      "E03E"
+    ],
+    "tags": [
+      "Estados Unidos 2",
+      "Estados Unidos"
+    ]
+  },
+  "unidos": {
+    "codigos": [
+      "E03D",
+      "E03E"
+    ],
+    "tags": [
+      "Estados Unidos 2",
+      "Estados Unidos"
+    ]
+  },
+  "europa": {
+    "codigos": [
+      "E040",
+      "E03F"
+    ],
+    "tags": [
+      "Europa",
+      "Europa 2"
+    ]
+  },
+  "ezeiza": {
+    "codigos": [
+      "E041"
+    ],
+    "tags": [
+      "Ezeiza"
+    ]
+  },
+  "finlandia": {
+    "codigos": [
+      "E042"
+    ],
+    "tags": [
+      "Finlandia 2"
+    ]
+  },
+  "formosa": {
+    "codigos": [
+      "E043"
+    ],
+    "tags": [
+      "Formosa"
+    ]
+  },
+  "francia": {
+    "codigos": [
+      "E045",
+      "E044"
+    ],
+    "tags": [
+      "Francia",
+      "Francia 2"
+    ]
+  },
+  "gran": {
+    "codigos": [
+      "E046"
+    ],
+    "tags": [
+      "Gran Bretaña"
+    ]
+  },
+  "bretaña": {
+    "codigos": [
+      "E046"
+    ],
+    "tags": [
+      "Gran Bretaña"
+    ]
+  },
+  "grecia": {
+    "codigos": [
+      "E048",
+      "E047"
+    ],
+    "tags": [
+      "Grecia",
+      "Grecia 2"
+    ]
+  },
+  "groenlandia": {
+    "codigos": [
+      "E049"
+    ],
+    "tags": [
+      "Groenlandia 2"
+    ]
+  },
+  "guatemala": {
+    "codigos": [
+      "E04A"
+    ],
+    "tags": [
+      "Guatemala 2"
+    ]
+  },
+  "guyana": {
+    "codigos": [
+      "E04B"
+    ],
+    "tags": [
+      "Guyana 2"
+    ]
+  },
+  "haití": {
+    "codigos": [
+      "E04C"
+    ],
+    "tags": [
+      "Haití 2"
+    ]
+  },
+  "holanda": {
+    "codigos": [
+      "E04D"
+    ],
+    "tags": [
+      "Holanda"
+    ]
+  },
+  "honduras": {
+    "codigos": [
+      "E04E"
+    ],
+    "tags": [
+      "Honduras 2"
+    ]
+  },
+  "hungría": {
+    "codigos": [
+      "E04F"
+    ],
+    "tags": [
+      "Hungría 2"
+    ]
+  },
+  "india": {
+    "codigos": [
+      "E051",
+      "E050"
+    ],
+    "tags": [
+      "India",
+      "India 2"
+    ]
+  },
+  "inglaterra": {
+    "codigos": [
+      "E052"
+    ],
+    "tags": [
+      "Inglaterra 2"
+    ]
+  },
+  "irlanda": {
+    "codigos": [
+      "E053"
+    ],
+    "tags": [
+      "Irlanda 2"
+    ]
+  },
+  "irán": {
+    "codigos": [
+      "E054"
+    ],
+    "tags": [
+      "Irán 2"
+    ]
+  },
+  "israel": {
+    "codigos": [
+      "E056",
+      "E055"
+    ],
+    "tags": [
+      "Israel",
+      "Israel 2"
+    ]
+  },
+  "italia": {
+    "codigos": [
+      "E058",
+      "E057"
+    ],
+    "tags": [
+      "Italia",
+      "Italia 2"
+    ]
+  },
+  "jamaica": {
+    "codigos": [
+      "E059"
+    ],
+    "tags": [
+      "Jamaica"
+    ]
+  },
+  "japón": {
+    "codigos": [
+      "E05A"
+    ],
+    "tags": [
+      "Japón 2"
+    ]
+  },
+  "jesucristo": {
+    "codigos": [
+      "E05B"
+    ],
+    "tags": [
+      "Jesucristo_Jesús"
+    ]
+  },
+  "jesús": {
+    "codigos": [
+      "E05B"
+    ],
+    "tags": [
+      "Jesucristo_Jesús"
+    ]
+  },
+  "jujuy": {
+    "codigos": [
+      "E05C"
+    ],
+    "tags": [
+      "Jujuy"
+    ]
+  },
+  "kennedy": {
+    "codigos": [
+      "E05D"
+    ],
+    "tags": [
+      "Kennedy"
+    ]
+  },
+  "pampa": {
+    "codigos": [
+      "E05E"
+    ],
+    "tags": [
+      "La Pampa"
+    ]
+  },
+  "plata": {
+    "codigos": [
+      "E05F",
+      "E302",
+      "E062"
+    ],
+    "tags": [
+      "La Plata",
+      "enriquecer_hacer plata",
+      "Mar del Plata"
+    ]
+  },
+  "rioja": {
+    "codigos": [
+      "E060"
+    ],
+    "tags": [
+      "La Rioja"
+    ]
+  },
+  "malvinas": {
+    "codigos": [
+      "E061"
+    ],
+    "tags": [
+      "Malvinas"
+    ]
+  },
+  "mar": {
+    "codigos": [
+      "E42E",
+      "E062"
+    ],
+    "tags": [
+      "mar",
+      "Mar del Plata"
+    ]
+  },
+  "matemática": {
+    "codigos": [
+      "E063"
+    ],
+    "tags": [
+      "Matemática"
+    ]
+  },
+  "mendoza": {
+    "codigos": [
+      "E064"
+    ],
+    "tags": [
+      "Mendoza"
+    ]
+  },
+  "menem": {
+    "codigos": [
+      "E065"
+    ],
+    "tags": [
+      "Menem"
+    ]
+  },
+  "milán": {
+    "codigos": [
+      "E066"
+    ],
+    "tags": [
+      "Milán"
+    ]
+  },
+  "misiones": {
+    "codigos": [
+      "E067"
+    ],
+    "tags": [
+      "Misiones"
+    ]
+  },
+  "montevideo": {
+    "codigos": [
+      "E068"
+    ],
+    "tags": [
+      "Montevideo 2"
+    ]
+  },
+  "municipalidad": {
+    "codigos": [
+      "E069"
+    ],
+    "tags": [
+      "Municipalidad"
+    ]
+  },
+  "méxico": {
+    "codigos": [
+      "E06B",
+      "E06A"
+    ],
+    "tags": [
+      "México",
+      "México 2"
+    ]
+  },
+  "neuquén": {
+    "codigos": [
+      "E06C"
+    ],
+    "tags": [
+      "Neuquén"
+    ]
+  },
+  "nicaragua": {
+    "codigos": [
+      "E06D"
+    ],
+    "tags": [
+      "Nicaragua 2"
+    ]
+  },
+  "noruega": {
+    "codigos": [
+      "E06E"
+    ],
+    "tags": [
+      "Noruega 2"
+    ]
+  },
+  "nueva": {
+    "codigos": [
+      "E49B",
+      "E06F",
+      "E070"
+    ],
+    "tags": [
+      "nuevo_nueva",
+      "Nueva York",
+      "Nueva Zelanda 2"
+    ]
+  },
+  "york": {
+    "codigos": [
+      "E06F"
+    ],
+    "tags": [
+      "Nueva York"
+    ]
+  },
+  "zelanda": {
+    "codigos": [
+      "E070"
+    ],
+    "tags": [
+      "Nueva Zelanda 2"
+    ]
+  },
+  "oceanía": {
+    "codigos": [
+      "E071"
+    ],
+    "tags": [
+      "Oceanía 2"
+    ]
+  },
+  "panamá": {
+    "codigos": [
+      "E072"
+    ],
+    "tags": [
+      "Panamá 2"
+    ]
+  },
+  "paraguay": {
+    "codigos": [
+      "E073"
+    ],
+    "tags": [
+      "Paraguay"
+    ]
+  },
+  "parís": {
+    "codigos": [
+      "E074"
+    ],
+    "tags": [
+      "París"
+    ]
+  },
+  "pastor": {
+    "codigos": [
+      "E075"
+    ],
+    "tags": [
+      "Pastor protestante"
+    ]
+  },
+  "protestante": {
+    "codigos": [
+      "E075"
+    ],
+    "tags": [
+      "Pastor protestante"
+    ]
+  },
+  "patagonia": {
+    "codigos": [
+      "E076"
+    ],
+    "tags": [
+      "Patagonia"
+    ]
+  },
+  "perón": {
+    "codigos": [
+      "E077"
+    ],
+    "tags": [
+      "Perón"
+    ]
+  },
+  "perú": {
+    "codigos": [
+      "E078"
+    ],
+    "tags": [
+      "Perú 2"
+    ]
+  },
+  "polonia": {
+    "codigos": [
+      "E079"
+    ],
+    "tags": [
+      "Polonia 2"
+    ]
+  },
+  "portugal": {
+    "codigos": [
+      "E07B",
+      "E07A"
+    ],
+    "tags": [
+      "Portugal",
+      "Portugal 2"
+    ]
+  },
+  "puerto": {
+    "codigos": [
+      "E07C"
+    ],
+    "tags": [
+      "Puerto Rico 2"
+    ]
+  },
+  "rico": {
+    "codigos": [
+      "E584",
+      "E585",
+      "E07C"
+    ],
+    "tags": [
+      "rico_rica_privado",
+      "rico_rica_sabroso_sabrosa",
+      "Puerto Rico 2"
+    ]
+  },
+  "república": {
+    "codigos": [
+      "E07D"
+    ],
+    "tags": [
+      "República Dominicana 2"
+    ]
+  },
+  "dominicana": {
+    "codigos": [
+      "E07D"
+    ],
+    "tags": [
+      "República Dominicana 2"
+    ]
+  },
+  "rivadavia": {
+    "codigos": [
+      "E07E"
+    ],
+    "tags": [
+      "Rivadavia"
+    ]
+  },
+  "river": {
+    "codigos": [
+      "E07F"
+    ],
+    "tags": [
+      "River Plate"
+    ]
+  },
+  "plate": {
+    "codigos": [
+      "E07F"
+    ],
+    "tags": [
+      "River Plate"
+    ]
+  },
+  "rosario": {
+    "codigos": [
+      "E080"
+    ],
+    "tags": [
+      "Rosario"
+    ]
+  },
+  "rosas": {
+    "codigos": [
+      "E081"
+    ],
+    "tags": [
+      "Rosas"
+    ]
+  },
+  "rusia": {
+    "codigos": [
+      "E083",
+      "E082"
+    ],
+    "tags": [
+      "Rusia",
+      "Rusia 2"
+    ]
+  },
+  "río": {
+    "codigos": [
+      "E595",
+      "E084"
+    ],
+    "tags": [
+      "río",
+      "Río Negro"
+    ]
+  },
+  "negro": {
+    "codigos": [
+      "E489",
+      "E084"
+    ],
+    "tags": [
+      "negro",
+      "Río Negro"
+    ]
+  },
+  "salta": {
+    "codigos": [
+      "E085"
+    ],
+    "tags": [
+      "Salta"
+    ]
+  },
+  "saltar": {
+    "codigos": [
+      "E5A0",
+      "E086"
+    ],
+    "tags": [
+      "saltar",
+      "Saltar a la soga"
+    ]
+  },
+  "soga": {
+    "codigos": [
+      "E086"
+    ],
+    "tags": [
+      "Saltar a la soga"
+    ]
+  },
+  "san": {
+    "codigos": [
+      "E087",
+      "E088",
+      "E089"
+    ],
+    "tags": [
+      "San Juan",
+      "San Luis",
+      "San Martín"
+    ]
+  },
+  "juan": {
+    "codigos": [
+      "E087"
+    ],
+    "tags": [
+      "San Juan"
+    ]
+  },
+  "luis": {
+    "codigos": [
+      "E088"
+    ],
+    "tags": [
+      "San Luis"
+    ]
+  },
+  "martín": {
+    "codigos": [
+      "E089"
+    ],
+    "tags": [
+      "San Martín"
+    ]
+  },
+  "santa": {
+    "codigos": [
+      "E08A",
+      "E08B"
+    ],
+    "tags": [
+      "Santa Cruz",
+      "Santa Fe"
+    ]
+  },
+  "cruz": {
+    "codigos": [
+      "E08A",
+      "E25B"
+    ],
+    "tags": [
+      "Santa Cruz",
+      "cruz roja"
+    ]
+  },
+  "fe": {
+    "codigos": [
+      "E08B"
+    ],
+    "tags": [
+      "Santa Fe"
+    ]
+  },
+  "santiago": {
+    "codigos": [
+      "E08C"
+    ],
+    "tags": [
+      "Santiago del Estero"
+    ]
+  },
+  "estero": {
+    "codigos": [
+      "E08C"
+    ],
+    "tags": [
+      "Santiago del Estero"
+    ]
+  },
+  "sarmiento": {
+    "codigos": [
+      "E08D"
+    ],
+    "tags": [
+      "Sarmiento"
+    ]
+  },
+  "sudáfrica": {
+    "codigos": [
+      "E08E"
+    ],
+    "tags": [
+      "Sudáfrica 2"
+    ]
+  },
+  "suecia": {
+    "codigos": [
+      "E08F"
+    ],
+    "tags": [
+      "Suecia 2"
+    ]
+  },
+  "suiza": {
+    "codigos": [
+      "E090"
+    ],
+    "tags": [
+      "Suiza"
+    ]
+  },
+  "surinam": {
+    "codigos": [
+      "E091"
+    ],
+    "tags": [
+      "Surinam 2"
+    ]
+  },
+  "tierra": {
+    "codigos": [
+      "E60F",
+      "E092"
+    ],
+    "tags": [
+      "tierra_terreno",
+      "Tierra del Fuego, Antártida Argentina e Islas del Atlántico Sur"
+    ]
+  },
+  "fuego": {
+    "codigos": [
+      "E356",
+      "E092"
+    ],
+    "tags": [
+      "fuego",
+      "Tierra del Fuego, Antártida Argentina e Islas del Atlántico Sur"
+    ]
+  },
+  "islas": {
+    "codigos": [
+      "E092"
+    ],
+    "tags": [
+      "Tierra del Fuego, Antártida Argentina e Islas del Atlántico Sur"
+    ]
+  },
+  "atlántico": {
+    "codigos": [
+      "E092"
+    ],
+    "tags": [
+      "Tierra del Fuego, Antártida Argentina e Islas del Atlántico Sur"
+    ]
+  },
+  "tucumán": {
+    "codigos": [
+      "E093"
+    ],
+    "tags": [
+      "Tucumán"
+    ]
+  },
+  "turquía": {
+    "codigos": [
+      "E095",
+      "E094"
+    ],
+    "tags": [
+      "Turquía",
+      "Turquía 2"
+    ]
+  },
+  "túnez": {
+    "codigos": [
+      "E096"
+    ],
+    "tags": [
+      "Túnez 2"
+    ]
+  },
+  "ucrania": {
+    "codigos": [
+      "E097"
+    ],
+    "tags": [
+      "Ucrania 2"
+    ]
+  },
+  "uruguay": {
+    "codigos": [
+      "E099",
+      "E098"
+    ],
+    "tags": [
+      "Uruguay",
+      "Uruguay 2"
+    ]
+  },
+  "venezuela": {
+    "codigos": [
+      "E09A"
+    ],
+    "tags": [
+      "Venezuela 2"
+    ]
+  },
+  "virgen": {
+    "codigos": [
+      "E09B"
+    ],
+    "tags": [
+      "Virgen (María)"
+    ]
+  },
+  "maría": {
+    "codigos": [
+      "E09B"
+    ],
+    "tags": [
+      "Virgen (María)"
+    ]
+  },
+  "washington": {
+    "codigos": [
+      "E09C"
+    ],
+    "tags": [
+      "Washington"
+    ]
+  },
+  "yugoslavia": {
+    "codigos": [
+      "E09E",
+      "E09D"
+    ],
+    "tags": [
+      "Yugoslavia",
+      "Yugoslavia 2"
+    ]
+  },
+  "zambia": {
+    "codigos": [
+      "E09F"
+    ],
+    "tags": [
+      "Zambia 2"
     ]
   },
   "veces": {
@@ -141,22 +1517,22 @@
   },
   "abrir": {
     "codigos": [
-      "E0AA",
-      "E0AB"
+      "E0AB",
+      "E0AA"
     ],
     "tags": [
-      "abrir puerta",
-      "abrir_abierto_abierta"
+      "abrir_abierto_abierta",
+      "abrir puerta"
     ]
   },
   "puerta": {
     "codigos": [
-      "E0AA",
-      "E545"
+      "E545",
+      "E0AA"
     ],
     "tags": [
-      "abrir puerta",
-      "puerta"
+      "puerta",
+      "abrir puerta"
     ]
   },
   "abierto": {
@@ -409,26 +1785,26 @@
   },
   "tener": {
     "codigos": [
-      "E0C3",
-      "E48E",
+      "E604",
       "E603",
-      "E604"
+      "E0C3",
+      "E48E"
     ],
     "tags": [
-      "adormecer_tener sueño",
-      "no haber_no tener",
+      "tener",
       "tener razón",
-      "tener"
+      "adormecer_tener sueño",
+      "no haber_no tener"
     ]
   },
   "sueño": {
     "codigos": [
-      "E0C3",
-      "E5D8"
+      "E5D8",
+      "E0C3"
     ],
     "tags": [
-      "adormecer_tener sueño",
-      "soñar_sueño"
+      "soñar_sueño",
+      "adormecer_tener sueño"
     ]
   },
   "adorno": {
@@ -477,16 +1853,6 @@
     ],
     "tags": [
       "afiliado_afiliada"
-    ]
-  },
-  "áfrica": {
-    "codigos": [
-      "E696",
-      "E697"
-    ],
-    "tags": [
-      "África 2",
-      "África"
     ]
   },
   "agarrar": {
@@ -541,13 +1907,13 @@
   },
   "agua": {
     "codigos": [
-      "E0CE",
       "E0CF",
+      "E0CE",
       "E43F"
     ],
     "tags": [
-      "agua nieve",
       "agua",
+      "agua nieve",
       "medusa_agua viva"
     ]
   },
@@ -573,14 +1939,6 @@
     ],
     "tags": [
       "aguantar_soportar"
-    ]
-  },
-  "águila": {
-    "codigos": [
-      "E698"
-    ],
-    "tags": [
-      "águila"
     ]
   },
   "aguilucho": {
@@ -655,14 +2013,6 @@
       "ajedrez"
     ]
   },
-  "álamo": {
-    "codigos": [
-      "E699"
-    ],
-    "tags": [
-      "álamo"
-    ]
-  },
   "albañil": {
     "codigos": [
       "E0D8"
@@ -703,16 +2053,6 @@
       "alcohol"
     ]
   },
-  "alemania": {
-    "codigos": [
-      "E000",
-      "E001"
-    ],
-    "tags": [
-      "Alemania 2",
-      "Alemania"
-    ]
-  },
   "alfabeto": {
     "codigos": [
       "E0DC"
@@ -721,28 +2061,12 @@
       "alfabeto"
     ]
   },
-  "alfonsín": {
-    "codigos": [
-      "E002"
-    ],
-    "tags": [
-      "Alfonsín"
-    ]
-  },
   "algodón": {
     "codigos": [
       "E0DD"
     ],
     "tags": [
       "algodón"
-    ]
-  },
-  "alíscafo": {
-    "codigos": [
-      "E0E8"
-    ],
-    "tags": [
-      "alíscafo"
     ]
   },
   "aliviar": {
@@ -841,6 +2165,14 @@
       "alumnos"
     ]
   },
+  "alíscafo": {
+    "codigos": [
+      "E0E8"
+    ],
+    "tags": [
+      "alíscafo"
+    ]
+  },
   "amamantar": {
     "codigos": [
       "E0E9"
@@ -891,12 +2223,12 @@
   },
   "querer": {
     "codigos": [
-      "E0ED",
-      "E550"
+      "E550",
+      "E0ED"
     ],
     "tags": [
-      "amar_querer",
-      "querer"
+      "querer",
+      "amar_querer"
     ]
   },
   "amargado": {
@@ -1001,72 +2333,6 @@
       "amenazar_amenaza"
     ]
   },
-  "américa": {
-    "codigos": [
-      "E003",
-      "E005",
-      "E006",
-      "E007",
-      "E004",
-      "E008"
-    ],
-    "tags": [
-      "América Central 2",
-      "América del Norte 2",
-      "América del Sur 2",
-      "América del Sur_Sudamérica",
-      "América Latina 2",
-      "América"
-    ]
-  },
-  "central": {
-    "codigos": [
-      "E003"
-    ],
-    "tags": [
-      "América Central 2"
-    ]
-  },
-  "norte": {
-    "codigos": [
-      "E005",
-      "E493"
-    ],
-    "tags": [
-      "América del Norte 2",
-      "norte"
-    ]
-  },
-  "sur": {
-    "codigos": [
-      "E006",
-      "E007",
-      "E5E7",
-      "erra del Fuego"
-    ],
-    "tags": [
-      "América del Sur 2",
-      "América del Sur_Sudamérica",
-      "sur",
-      " Antártida Argentina e Islas del Atlántico Sur.svg"
-    ]
-  },
-  "sudamérica": {
-    "codigos": [
-      "E007"
-    ],
-    "tags": [
-      "América del Sur_Sudamérica"
-    ]
-  },
-  "latina": {
-    "codigos": [
-      "E004"
-    ],
-    "tags": [
-      "América Latina 2"
-    ]
-  },
   "ametralladora": {
     "codigos": [
       "E0F6"
@@ -1123,14 +2389,6 @@
     ],
     "tags": [
       "amoroso_amorosa"
-    ]
-  },
-  "análisis": {
-    "codigos": [
-      "E107"
-    ],
-    "tags": [
-      "análisis"
     ]
   },
   "ananá": {
@@ -1213,28 +2471,6 @@
       "anochecer"
     ]
   },
-  "antártida": {
-    "codigos": [
-      "E009",
-      "erra del Fuego"
-    ],
-    "tags": [
-      "Antártida Argentina",
-      " Antártida Argentina e Islas del Atlántico Sur.svg"
-    ]
-  },
-  "argentina": {
-    "codigos": [
-      "E009",
-      "E00B",
-      "erra del Fuego"
-    ],
-    "tags": [
-      "Antártida Argentina",
-      "Argentina",
-      " Antártida Argentina e Islas del Atlántico Sur.svg"
-    ]
-  },
   "antena": {
     "codigos": [
       "E101"
@@ -1245,13 +2481,13 @@
   },
   "techo": {
     "codigos": [
-      "E101",
       "E5F9",
+      "E101",
       "E664"
     ],
     "tags": [
-      "antena de techo",
       "techo",
+      "antena de techo",
       "ventilador de techo"
     ]
   },
@@ -1273,12 +2509,12 @@
   },
   "ayer": {
     "codigos": [
-      "E103",
-      "E144"
+      "E144",
+      "E103"
     ],
     "tags": [
-      "antes de ayer_anteayer",
-      "ayer"
+      "ayer",
+      "antes de ayer_anteayer"
     ]
   },
   "anteayer": {
@@ -1329,24 +2565,12 @@
       "anular"
     ]
   },
-  "año": {
+  "análisis": {
     "codigos": [
-      "E149",
-      "E14A"
+      "E107"
     ],
     "tags": [
-      "año pasado",
-      "año"
-    ]
-  },
-  "pasado": {
-    "codigos": [
-      "E149",
-      "E4D3"
-    ],
-    "tags": [
-      "año pasado",
-      "pasado"
+      "análisis"
     ]
   },
   "apagar": {
@@ -1391,23 +2615,23 @@
   },
   "aplaudir": {
     "codigos": [
-      "E10C",
-      "E10D"
+      "E10D",
+      "E10C"
     ],
     "tags": [
-      "aplaudir (Lengua de Señas)",
-      "aplaudir"
+      "aplaudir",
+      "aplaudir (Lengua de Señas)"
     ]
   },
   "lengua": {
     "codigos": [
-      "E10C",
       "E3F9",
+      "E10C",
       "E5BA"
     ],
     "tags": [
-      "aplaudir (Lengua de Señas)",
       "lengua oral",
+      "aplaudir (Lengua de Señas)",
       "señar_hablar Lengua de Señas"
     ]
   },
@@ -1471,27 +2695,27 @@
   },
   "más": {
     "codigos": [
-      "E113",
       "E479",
       "E47A",
+      "E113",
       "E4CC"
     ],
     "tags": [
-      "aproximadamente_más o menos",
       "más",
       "más_2",
+      "aproximadamente_más o menos",
       "parece_parecer_más o menos"
     ]
   },
   "menos": {
     "codigos": [
-      "E113",
       "E444",
+      "E113",
       "E4CC"
     ],
     "tags": [
-      "aproximadamente_más o menos",
       "menos",
+      "aproximadamente_más o menos",
       "parece_parecer_más o menos"
     ]
   },
@@ -1519,36 +2743,12 @@
       "aquí"
     ]
   },
-  "arabia": {
-    "codigos": [
-      "E00A"
-    ],
-    "tags": [
-      "Arabia"
-    ]
-  },
   "araña": {
     "codigos": [
       "E116"
     ],
     "tags": [
       "araña"
-    ]
-  },
-  "árbitro": {
-    "codigos": [
-      "E69A"
-    ],
-    "tags": [
-      "árbitro"
-    ]
-  },
-  "árbol": {
-    "codigos": [
-      "E69B"
-    ],
-    "tags": [
-      "árbol"
     ]
   },
   "arco": {
@@ -1771,14 +2971,6 @@
       "asesinar_asesino"
     ]
   },
-  "asia": {
-    "codigos": [
-      "E00C"
-    ],
-    "tags": [
-      "Asia 2"
-    ]
-  },
   "asma": {
     "codigos": [
       "E12D"
@@ -1907,14 +3099,6 @@
       "atrás"
     ]
   },
-  "audífono": {
-    "codigos": [
-      "E13A"
-    ],
-    "tags": [
-      "audífono"
-    ]
-  },
   "audiograma": {
     "codigos": [
       "E138"
@@ -1929,6 +3113,14 @@
     ],
     "tags": [
       "audiología"
+    ]
+  },
+  "audífono": {
+    "codigos": [
+      "E13A"
+    ],
+    "tags": [
+      "audífono"
     ]
   },
   "aumentar": {
@@ -1953,26 +3145,6 @@
     ],
     "tags": [
       "austral"
-    ]
-  },
-  "australia": {
-    "codigos": [
-      "E00D",
-      "E00E"
-    ],
-    "tags": [
-      "Australia 2",
-      "Australia"
-    ]
-  },
-  "austria": {
-    "codigos": [
-      "E00F",
-      "E010"
-    ],
-    "tags": [
-      "Austria 2",
-      "Austria"
     ]
   },
   "auto": {
@@ -2023,14 +3195,6 @@
       "avergonzado"
     ]
   },
-  "avión": {
-    "codigos": [
-      "E143"
-    ],
-    "tags": [
-      "avión"
-    ]
-  },
   "avisar": {
     "codigos": [
       "E142"
@@ -2045,6 +3209,14 @@
     ],
     "tags": [
       "avisar_aviso"
+    ]
+  },
+  "avión": {
+    "codigos": [
+      "E143"
+    ],
+    "tags": [
+      "avión"
     ]
   },
   "ayudante": {
@@ -2063,6 +3235,14 @@
       "ayudar"
     ]
   },
+  "azul": {
+    "codigos": [
+      "E147"
+    ],
+    "tags": [
+      "azul"
+    ]
+  },
   "azúcar": {
     "codigos": [
       "E148"
@@ -2071,12 +3251,24 @@
       "azúcar"
     ]
   },
-  "azul": {
+  "año": {
     "codigos": [
-      "E147"
+      "E14A",
+      "E149"
     ],
     "tags": [
-      "azul"
+      "año",
+      "año pasado"
+    ]
+  },
+  "pasado": {
+    "codigos": [
+      "E4D3",
+      "E149"
+    ],
+    "tags": [
+      "pasado",
+      "año pasado"
     ]
   },
   "bailar": {
@@ -2191,22 +3383,6 @@
       "bandoneón"
     ]
   },
-  "bañarse": {
-    "codigos": [
-      "E163"
-    ],
-    "tags": [
-      "bañarse"
-    ]
-  },
-  "baño": {
-    "codigos": [
-      "E164"
-    ],
-    "tags": [
-      "baño"
-    ]
-  },
   "barato": {
     "codigos": [
       "E157"
@@ -2271,14 +3447,6 @@
       "base"
     ]
   },
-  "básquet": {
-    "codigos": [
-      "E199"
-    ],
-    "tags": [
-      "básquet"
-    ]
-  },
   "basta": {
     "codigos": [
       "E15E"
@@ -2327,12 +3495,20 @@
       "bautismo_bautizar"
     ]
   },
-  "bebé": {
+  "bañarse": {
     "codigos": [
-      "E167"
+      "E163"
     ],
     "tags": [
-      "bebé"
+      "bañarse"
+    ]
+  },
+  "baño": {
+    "codigos": [
+      "E164"
+    ],
+    "tags": [
+      "baño"
     ]
   },
   "beber": {
@@ -2361,36 +3537,20 @@
       "bebida"
     ]
   },
+  "bebé": {
+    "codigos": [
+      "E167"
+    ],
+    "tags": [
+      "bebé"
+    ]
+  },
   "beige": {
     "codigos": [
       "E168"
     ],
     "tags": [
       "beige"
-    ]
-  },
-  "bélgica": {
-    "codigos": [
-      "E01B"
-    ],
-    "tags": [
-      "Bélgica"
-    ]
-  },
-  "belgrano": {
-    "codigos": [
-      "E011"
-    ],
-    "tags": [
-      "Belgrano"
-    ]
-  },
-  "belice": {
-    "codigos": [
-      "E012"
-    ],
-    "tags": [
-      "Belice 2"
     ]
   },
   "besar": {
@@ -2431,14 +3591,6 @@
     ],
     "tags": [
       "bicicleta"
-    ]
-  },
-  "bielorrusia": {
-    "codigos": [
-      "E013"
-    ],
-    "tags": [
-      "Bielorrusia 2"
     ]
   },
   "bien": {
@@ -2499,12 +3651,12 @@
   },
   "billete": {
     "codigos": [
-      "E173",
-      "E174"
+      "E174",
+      "E173"
     ],
     "tags": [
-      "billete de lotería",
-      "billete"
+      "billete",
+      "billete de lotería"
     ]
   },
   "lotería": {
@@ -2563,24 +3715,6 @@
       "blusa"
     ]
   },
-  "boca": {
-    "codigos": [
-      "E17A",
-      "E014"
-    ],
-    "tags": [
-      "boca",
-      "Boca-Juniors"
-    ]
-  },
-  "juniors": {
-    "codigos": [
-      "E014"
-    ],
-    "tags": [
-      "Boca-Juniors"
-    ]
-  },
   "bochas": {
     "codigos": [
       "E17B"
@@ -2605,32 +3739,6 @@
       "boina"
     ]
   },
-  "bolígrafo": {
-    "codigos": [
-      "E17F"
-    ],
-    "tags": [
-      "bolígrafo_birome"
-    ]
-  },
-  "birome": {
-    "codigos": [
-      "E17F"
-    ],
-    "tags": [
-      "bolígrafo_birome"
-    ]
-  },
-  "bolivia": {
-    "codigos": [
-      "E015",
-      "E016"
-    ],
-    "tags": [
-      "Bolivia 2",
-      "Bolivia"
-    ]
-  },
   "bolso": {
     "codigos": [
       "E17E"
@@ -2645,6 +3753,22 @@
     ],
     "tags": [
       "bolso_bolsa"
+    ]
+  },
+  "bolígrafo": {
+    "codigos": [
+      "E17F"
+    ],
+    "tags": [
+      "bolígrafo_birome"
+    ]
+  },
+  "birome": {
+    "codigos": [
+      "E17F"
+    ],
+    "tags": [
+      "bolígrafo_birome"
     ]
   },
   "bombacha": {
@@ -2673,26 +3797,26 @@
   },
   "bordar": {
     "codigos": [
-      "E183",
-      "E184"
+      "E184",
+      "E183"
     ],
     "tags": [
-      "bordar a máquina",
-      "bordar"
+      "bordar",
+      "bordar a máquina"
     ]
   },
   "máquina": {
     "codigos": [
+      "E478",
       "E183",
       "E476",
-      "E477",
-      "E478"
+      "E477"
     ],
     "tags": [
+      "máquina_motor",
       "bordar a máquina",
       "máquina de coser",
-      "máquina de escribir",
-      "máquina_motor"
+      "máquina de escribir"
     ]
   },
   "borracho": {
@@ -2761,16 +3885,6 @@
       "boxeo"
     ]
   },
-  "brasil": {
-    "codigos": [
-      "E017",
-      "E018"
-    ],
-    "tags": [
-      "Brasil 2",
-      "Brasil"
-    ]
-  },
   "brazo": {
     "codigos": [
       "E18C"
@@ -2821,12 +3935,12 @@
   },
   "sol": {
     "codigos": [
-      "E191",
-      "E5CE"
+      "E5CE",
+      "E191"
     ],
     "tags": [
-      "broncear_tomar sol",
-      "sol"
+      "sol",
+      "broncear_tomar sol"
     ]
   },
   "bueno": {
@@ -2845,48 +3959,12 @@
       "bueno_buena"
     ]
   },
-  "buenos": {
-    "codigos": [
-      "E019",
-      "E01F"
-    ],
-    "tags": [
-      "Buenos Aires",
-      "Capital Federal_Buenos Aires"
-    ]
-  },
-  "aires": {
-    "codigos": [
-      "E019",
-      "E01F"
-    ],
-    "tags": [
-      "Buenos Aires",
-      "Capital Federal_Buenos Aires"
-    ]
-  },
   "bufanda": {
     "codigos": [
       "E193"
     ],
     "tags": [
       "bufanda"
-    ]
-  },
-  "búho": {
-    "codigos": [
-      "E19A"
-    ],
-    "tags": [
-      "búho"
-    ]
-  },
-  "bulgaria": {
-    "codigos": [
-      "E01A"
-    ],
-    "tags": [
-      "Bulgaria 2"
     ]
   },
   "burla": {
@@ -2931,32 +4009,20 @@
       "busto"
     ]
   },
-  "c": {
+  "básquet": {
     "codigos": [
-      "E01C",
-      "E01D"
+      "E199"
     ],
     "tags": [
-      "C.A.D.E.S",
-      "C.A.S"
+      "básquet"
     ]
   },
-  "d": {
+  "búho": {
     "codigos": [
-      "E01C"
+      "E19A"
     ],
     "tags": [
-      "C.A.D.E.S"
-    ]
-  },
-  "s": {
-    "codigos": [
-      "E01C",
-      "E01D"
-    ],
-    "tags": [
-      "C.A.D.E.S",
-      "C.A.S"
+      "búho"
     ]
   },
   "cabalgar": {
@@ -2977,12 +4043,12 @@
   },
   "caballo": {
     "codigos": [
-      "E19B",
-      "E19C"
+      "E19C",
+      "E19B"
     ],
     "tags": [
-      "cabalgar_montar a caballo",
-      "caballo"
+      "caballo",
+      "cabalgar_montar a caballo"
     ]
   },
   "cabeza": {
@@ -3029,12 +4095,12 @@
   },
   "uno": {
     "codigos": [
-      "E1A1",
-      "E64C"
+      "E64C",
+      "E1A1"
     ],
     "tags": [
-      "cada uno_cada una",
-      "uno"
+      "uno",
+      "cada uno_cada una"
     ]
   },
   "cadena": {
@@ -3175,12 +4241,12 @@
   },
   "dinero": {
     "codigos": [
-      "E1B0",
-      "E2B9"
+      "E2B9",
+      "E1B0"
     ],
     "tags": [
-      "cambio de dinero",
-      "dinero"
+      "dinero",
+      "cambio de dinero"
     ]
   },
   "camello": {
@@ -3207,14 +4273,6 @@
       "camino"
     ]
   },
-  "camión": {
-    "codigos": [
-      "E1B7"
-    ],
-    "tags": [
-      "camión"
-    ]
-  },
   "camisa": {
     "codigos": [
       "E1B4"
@@ -3237,6 +4295,14 @@
     ],
     "tags": [
       "camisón"
+    ]
+  },
+  "camión": {
+    "codigos": [
+      "E1B7"
+    ],
+    "tags": [
+      "camión"
     ]
   },
   "campamento": {
@@ -3263,14 +4329,6 @@
       "campana"
     ]
   },
-  "campeón": {
-    "codigos": [
-      "E1BB"
-    ],
-    "tags": [
-      "campeón"
-    ]
-  },
   "campera": {
     "codigos": [
       "E1BA"
@@ -3279,20 +4337,20 @@
       "campera"
     ]
   },
+  "campeón": {
+    "codigos": [
+      "E1BB"
+    ],
+    "tags": [
+      "campeón"
+    ]
+  },
   "campo": {
     "codigos": [
       "E1BC"
     ],
     "tags": [
       "campo"
-    ]
-  },
-  "canadá": {
-    "codigos": [
-      "E01E"
-    ],
-    "tags": [
-      "Canadá"
     ]
   },
   "canasta": {
@@ -3367,30 +4425,14 @@
       "cantar"
     ]
   },
-  "capital": {
-    "codigos": [
-      "E01F"
-    ],
-    "tags": [
-      "Capital Federal_Buenos Aires"
-    ]
-  },
-  "federal": {
-    "codigos": [
-      "E01F"
-    ],
-    "tags": [
-      "Capital Federal_Buenos Aires"
-    ]
-  },
   "capitán": {
     "codigos": [
-      "E1C5",
-      "E1C6"
+      "E1C6",
+      "E1C5"
     ],
     "tags": [
-      "capitán del equipo",
-      "capitán"
+      "capitán",
+      "capitán del equipo"
     ]
   },
   "equipo": {
@@ -3431,30 +4473,6 @@
     ],
     "tags": [
       "caramelo"
-    ]
-  },
-  "cárcel": {
-    "codigos": [
-      "E273"
-    ],
-    "tags": [
-      "cárcel"
-    ]
-  },
-  "caribe": {
-    "codigos": [
-      "E020"
-    ],
-    "tags": [
-      "Caribe 2"
-    ]
-  },
-  "carísimo": {
-    "codigos": [
-      "E1D4"
-    ],
-    "tags": [
-      "carísimo"
     ]
   },
   "carnaval": {
@@ -3507,12 +4525,12 @@
   },
   "carrera": {
     "codigos": [
-      "E1D0",
-      "E1D1"
+      "E1D1",
+      "E1D0"
     ],
     "tags": [
-      "carrera de vallas",
-      "carrera"
+      "carrera",
+      "carrera de vallas"
     ]
   },
   "vallas": {
@@ -3539,6 +4557,14 @@
       "cartuchera"
     ]
   },
+  "carísimo": {
+    "codigos": [
+      "E1D4"
+    ],
+    "tags": [
+      "carísimo"
+    ]
+  },
   "casa": {
     "codigos": [
       "E1D5"
@@ -3557,22 +4583,22 @@
   },
   "casete": {
     "codigos": [
-      "E1D7",
-      "E1D8"
+      "E1D8",
+      "E1D7"
     ],
     "tags": [
-      "casete de video",
-      "casete"
+      "casete",
+      "casete de video"
     ]
   },
   "video": {
     "codigos": [
-      "E1D7",
-      "E673"
+      "E673",
+      "E1D7"
     ],
     "tags": [
-      "casete de video",
-      "video cable"
+      "video cable",
+      "casete de video"
     ]
   },
   "castigar": {
@@ -3583,28 +4609,20 @@
       "castigar"
     ]
   },
-  "castro": {
-    "codigos": [
-      "E021"
-    ],
-    "tags": [
-      "Castro"
-    ]
-  },
-  "catamarca": {
-    "codigos": [
-      "E022"
-    ],
-    "tags": [
-      "Catamarca"
-    ]
-  },
   "catarata": {
     "codigos": [
       "E1DA"
     ],
     "tags": [
       "catarata"
+    ]
+  },
+  "catorce": {
+    "codigos": [
+      "E1DB"
+    ],
+    "tags": [
+      "catorce"
     ]
   },
   "católico": {
@@ -3621,14 +4639,6 @@
     ],
     "tags": [
       "católico_católica"
-    ]
-  },
-  "catorce": {
-    "codigos": [
-      "E1DB"
-    ],
-    "tags": [
-      "catorce"
     ]
   },
   "cazar": {
@@ -3737,38 +4747,22 @@
   },
   "cerrar": {
     "codigos": [
-      "E1E8",
-      "E1E9"
+      "E1E9",
+      "E1E8"
     ],
     "tags": [
-      "cerrar con llave",
-      "cerrar"
+      "cerrar",
+      "cerrar con llave"
     ]
   },
   "llave": {
     "codigos": [
-      "E1E8",
-      "E411"
+      "E411",
+      "E1E8"
     ],
     "tags": [
-      "cerrar con llave",
-      "llave"
-    ]
-  },
-  "cerro": {
-    "codigos": [
-      "E023"
-    ],
-    "tags": [
-      "Cerro Catedral"
-    ]
-  },
-  "catedral": {
-    "codigos": [
-      "E023"
-    ],
-    "tags": [
-      "Cerro Catedral"
+      "llave",
+      "cerrar con llave"
     ]
   },
   "cerveza": {
@@ -3777,14 +4771,6 @@
     ],
     "tags": [
       "cerveza"
-    ]
-  },
-  "chaco": {
-    "codigos": [
-      "E024"
-    ],
-    "tags": [
-      "Chaco"
     ]
   },
   "chancho": {
@@ -3827,16 +4813,6 @@
       "chaucha"
     ]
   },
-  "checoslovaquia": {
-    "codigos": [
-      "E025",
-      "E026"
-    ],
-    "tags": [
-      "Checoslovaquia 2",
-      "Checoslovaquia"
-    ]
-  },
   "cheque": {
     "codigos": [
       "E1EE"
@@ -3851,24 +4827,6 @@
     ],
     "tags": [
       "chicle"
-    ]
-  },
-  "chile": {
-    "codigos": [
-      "E027",
-      "E028"
-    ],
-    "tags": [
-      "Chile 2",
-      "Chile"
-    ]
-  },
-  "china": {
-    "codigos": [
-      "E029"
-    ],
-    "tags": [
-      "China 2"
     ]
   },
   "chocar": {
@@ -3919,14 +4877,6 @@
       "chorizo"
     ]
   },
-  "chubut": {
-    "codigos": [
-      "E02A"
-    ],
-    "tags": [
-      "Chubut"
-    ]
-  },
   "chusma": {
     "codigos": [
       "E1F5"
@@ -3975,24 +4925,6 @@
       "cien"
     ]
   },
-  "ciencias": {
-    "codigos": [
-      "E02B",
-      "E559"
-    ],
-    "tags": [
-      "Ciencias naturales",
-      "química_ciencias"
-    ]
-  },
-  "naturales": {
-    "codigos": [
-      "E02B"
-    ],
-    "tags": [
-      "Ciencias naturales"
-    ]
-  },
   "ciento": {
     "codigos": [
       "E1F9"
@@ -4003,12 +4935,12 @@
   },
   "diez": {
     "codigos": [
-      "E1F9",
-      "E2B6"
+      "E2B6",
+      "E1F9"
     ],
     "tags": [
-      "ciento diez",
-      "diez"
+      "diez",
+      "ciento diez"
     ]
   },
   "ciervo": {
@@ -4021,22 +4953,22 @@
   },
   "cinco": {
     "codigos": [
-      "E1FB",
-      "E1FC"
+      "E1FC",
+      "E1FB"
     ],
     "tags": [
-      "cinco mil",
-      "cinco"
+      "cinco",
+      "cinco mil"
     ]
   },
   "mil": {
     "codigos": [
-      "E1FB",
-      "E450"
+      "E450",
+      "E1FB"
     ],
     "tags": [
-      "cinco mil",
-      "mil"
+      "mil",
+      "cinco mil"
     ]
   },
   "cincuenta": {
@@ -4053,6 +4985,16 @@
     ],
     "tags": [
       "cine"
+    ]
+  },
+  "cinturón": {
+    "codigos": [
+      "E1FF",
+      "E6A2"
+    ],
+    "tags": [
+      "cinturón",
+      "“apretarse el cinturón”"
     ]
   },
   "ciprés": {
@@ -4145,14 +5087,14 @@
   },
   "cola": {
     "codigos": [
-      "E209",
       "E210",
-      "E33D"
+      "E33D",
+      "E209"
     ],
     "tags": [
-      "coca cola",
       "cola",
-      "fila_cola"
+      "fila_cola",
+      "coca cola"
     ]
   },
   "cocina": {
@@ -4255,12 +5197,12 @@
   },
   "percha": {
     "codigos": [
-      "E215",
-      "E4F0"
+      "E4F0",
+      "E215"
     ],
     "tags": [
-      "colgar_percha",
-      "percha"
+      "percha",
+      "colgar_percha"
     ]
   },
   "colihue": {
@@ -4293,22 +5235,6 @@
     ],
     "tags": [
       "collar"
-    ]
-  },
-  "colombia": {
-    "codigos": [
-      "E02C"
-    ],
-    "tags": [
-      "Colombia"
-    ]
-  },
-  "colón": {
-    "codigos": [
-      "E02D"
-    ],
-    "tags": [
-      "Colón"
     ]
   },
   "color": {
@@ -4391,58 +5317,12 @@
       "como quieras"
     ]
   },
-  "cómo": {
-    "codigos": [
-      "E274",
-      "E275"
-    ],
-    "tags": [
-      "cómo te llamás_cómo se llama",
-      "cómo"
-    ]
-  },
-  "te": {
-    "codigos": [
-      "E274",
-      "E557"
-    ],
-    "tags": [
-      "cómo te llamás_cómo se llama",
-      "qué te importa"
-    ]
-  },
-  "llamás": {
-    "codigos": [
-      "E274"
-    ],
-    "tags": [
-      "cómo te llamás_cómo se llama"
-    ]
-  },
-  "llama": {
-    "codigos": [
-      "E274",
-      "E40E"
-    ],
-    "tags": [
-      "cómo te llamás_cómo se llama",
-      "llama"
-    ]
-  },
   "compañeros": {
     "codigos": [
       "E221"
     ],
     "tags": [
       "compañeros"
-    ]
-  },
-  "compás": {
-    "codigos": [
-      "E229"
-    ],
-    "tags": [
-      "compás"
     ]
   },
   "competencia": {
@@ -4533,6 +5413,14 @@
       "computadora"
     ]
   },
+  "compás": {
+    "codigos": [
+      "E229"
+    ],
+    "tags": [
+      "compás"
+    ]
+  },
   "comunicar": {
     "codigos": [
       "E22A"
@@ -4579,14 +5467,6 @@
     ],
     "tags": [
       "concentrar_concentración"
-    ]
-  },
-  "cóndor": {
-    "codigos": [
-      "E276"
-    ],
-    "tags": [
-      "cóndor"
     ]
   },
   "conducta": {
@@ -4855,24 +5735,6 @@
       "conversar"
     ]
   },
-  "coñac": {
-    "codigos": [
-      "E255"
-    ],
-    "tags": [
-      "coñac_copa"
-    ]
-  },
-  "copa": {
-    "codigos": [
-      "E255",
-      "E242"
-    ],
-    "tags": [
-      "coñac_copa",
-      "copa"
-    ]
-  },
   "coordinador": {
     "codigos": [
       "E241"
@@ -4887,6 +5749,16 @@
     ],
     "tags": [
       "coordinador_coordinadora"
+    ]
+  },
+  "copa": {
+    "codigos": [
+      "E242",
+      "E255"
+    ],
+    "tags": [
+      "copa",
+      "coñac_copa"
     ]
   },
   "copiar": {
@@ -4909,12 +5781,12 @@
   },
   "hacer": {
     "codigos": [
-      "E245",
-      "E302"
+      "E302",
+      "E245"
     ],
     "tags": [
-      "copular_hacer el amor",
-      "enriquecer_hacer plata"
+      "enriquecer_hacer plata",
+      "copular_hacer el amor"
     ]
   },
   "coqueta": {
@@ -4953,12 +5825,12 @@
   },
   "corbata": {
     "codigos": [
-      "E248",
-      "E249"
+      "E249",
+      "E248"
     ],
     "tags": [
-      "corbata moñito",
-      "corbata"
+      "corbata",
+      "corbata moñito"
     ]
   },
   "moñito": {
@@ -4967,22 +5839,6 @@
     ],
     "tags": [
       "corbata moñito"
-    ]
-  },
-  "córdoba": {
-    "codigos": [
-      "E032"
-    ],
-    "tags": [
-      "Córdoba"
-    ]
-  },
-  "corea": {
-    "codigos": [
-      "E02E"
-    ],
-    "tags": [
-      "Corea 2"
     ]
   },
   "cornudo": {
@@ -5049,14 +5905,6 @@
       "correr"
     ]
   },
-  "corrientes": {
-    "codigos": [
-      "E02F"
-    ],
-    "tags": [
-      "Corrientes"
-    ]
-  },
   "cortar": {
     "codigos": [
       "E250"
@@ -5115,24 +5963,12 @@
       "máquina de coser"
     ]
   },
-  "costa": {
+  "coñac": {
     "codigos": [
-      "E030"
+      "E255"
     ],
     "tags": [
-      "Costa Rica 2"
-    ]
-  },
-  "rica": {
-    "codigos": [
-      "E030",
-      "E584",
-      "E585"
-    ],
-    "tags": [
-      "Costa Rica 2",
-      "rico_rica_privado",
-      "rico_rica_sabroso_sabrosa"
+      "coñac_copa"
     ]
   },
   "crear": {
@@ -5185,12 +6021,12 @@
   },
   "relámpago": {
     "codigos": [
-      "E259",
-      "E56E"
+      "E56E",
+      "E259"
     ],
     "tags": [
-      "cremallera_cierre relámpago",
-      "relámpago"
+      "relámpago",
+      "cremallera_cierre relámpago"
     ]
   },
   "crochet": {
@@ -5209,16 +6045,6 @@
       "crochet_ganchillo"
     ]
   },
-  "cruz": {
-    "codigos": [
-      "E25B",
-      "E08A"
-    ],
-    "tags": [
-      "cruz roja",
-      "Santa Cruz"
-    ]
-  },
   "roja": {
     "codigos": [
       "E25B"
@@ -5233,38 +6059,6 @@
     ],
     "tags": [
       "cuaderno"
-    ]
-  },
-  "cuál": {
-    "codigos": [
-      "E26F"
-    ],
-    "tags": [
-      "cuál"
-    ]
-  },
-  "cuándo": {
-    "codigos": [
-      "E270"
-    ],
-    "tags": [
-      "cuándo"
-    ]
-  },
-  "cuánto": {
-    "codigos": [
-      "E271"
-    ],
-    "tags": [
-      "cuánto_cuántos"
-    ]
-  },
-  "cuántos": {
-    "codigos": [
-      "E271"
-    ],
-    "tags": [
-      "cuánto_cuántos"
     ]
   },
   "cuarenta": {
@@ -5289,14 +6083,6 @@
     ],
     "tags": [
       "cuatrocientos"
-    ]
-  },
-  "cuba": {
-    "codigos": [
-      "E031"
-    ],
-    "tags": [
-      "Cuba 2"
     ]
   },
   "cucaracha": {
@@ -5395,22 +6181,6 @@
       "cultura"
     ]
   },
-  "cuñado": {
-    "codigos": [
-      "E272"
-    ],
-    "tags": [
-      "cuñado_cuñada"
-    ]
-  },
-  "cuñada": {
-    "codigos": [
-      "E272"
-    ],
-    "tags": [
-      "cuñado_cuñada"
-    ]
-  },
   "cuota": {
     "codigos": [
       "E26B"
@@ -5457,6 +6227,108 @@
     ],
     "tags": [
       "curioso_curiosa"
+    ]
+  },
+  "cuál": {
+    "codigos": [
+      "E26F"
+    ],
+    "tags": [
+      "cuál"
+    ]
+  },
+  "cuándo": {
+    "codigos": [
+      "E270"
+    ],
+    "tags": [
+      "cuándo"
+    ]
+  },
+  "cuánto": {
+    "codigos": [
+      "E271"
+    ],
+    "tags": [
+      "cuánto_cuántos"
+    ]
+  },
+  "cuántos": {
+    "codigos": [
+      "E271"
+    ],
+    "tags": [
+      "cuánto_cuántos"
+    ]
+  },
+  "cuñado": {
+    "codigos": [
+      "E272"
+    ],
+    "tags": [
+      "cuñado_cuñada"
+    ]
+  },
+  "cuñada": {
+    "codigos": [
+      "E272"
+    ],
+    "tags": [
+      "cuñado_cuñada"
+    ]
+  },
+  "cárcel": {
+    "codigos": [
+      "E273"
+    ],
+    "tags": [
+      "cárcel"
+    ]
+  },
+  "cómo": {
+    "codigos": [
+      "E275",
+      "E274"
+    ],
+    "tags": [
+      "cómo",
+      "cómo te llamás_cómo se llama"
+    ]
+  },
+  "te": {
+    "codigos": [
+      "E557",
+      "E274"
+    ],
+    "tags": [
+      "qué te importa",
+      "cómo te llamás_cómo se llama"
+    ]
+  },
+  "llamás": {
+    "codigos": [
+      "E274"
+    ],
+    "tags": [
+      "cómo te llamás_cómo se llama"
+    ]
+  },
+  "llama": {
+    "codigos": [
+      "E40E",
+      "E274"
+    ],
+    "tags": [
+      "llama",
+      "cómo te llamás_cómo se llama"
+    ]
+  },
+  "cóndor": {
+    "codigos": [
+      "E276"
+    ],
+    "tags": [
+      "cóndor"
     ]
   },
   "dactilología": {
@@ -5523,14 +6395,6 @@
     ],
     "tags": [
       "deberes"
-    ]
-  },
-  "débil": {
-    "codigos": [
-      "E2DC"
-    ],
-    "tags": [
-      "débil"
     ]
   },
   "decena": {
@@ -5607,12 +6471,12 @@
   },
   "democracia": {
     "codigos": [
-      "E285",
-      "E286"
+      "E286",
+      "E285"
     ],
     "tags": [
-      "democracia cristiana",
-      "democracia"
+      "democracia",
+      "democracia cristiana"
     ]
   },
   "cristiana": {
@@ -5657,22 +6521,22 @@
   },
   "deporte": {
     "codigos": [
-      "E28A",
-      "E28B"
+      "E28B",
+      "E28A"
     ],
     "tags": [
-      "deporte (internacional)",
-      "deporte"
+      "deporte",
+      "deporte (internacional)"
     ]
   },
   "internacional": {
     "codigos": [
-      "E28A",
-      "E3C5"
+      "E3C5",
+      "E28A"
     ],
     "tags": [
-      "deporte (internacional)",
-      "internacional"
+      "internacional",
+      "deporte (internacional)"
     ]
   },
   "depositar": {
@@ -5789,18 +6653,18 @@
   },
   "no": {
     "codigos": [
-      "E297",
+      "E48F",
       "E486",
+      "E297",
       "E48D",
-      "E48E",
-      "E48F"
+      "E48E"
     ],
     "tags": [
-      "desconocer_no conocer",
+      "no",
       "negar_no",
+      "desconocer_no conocer",
       "no creer_increíble",
-      "no haber_no tener",
-      "no"
+      "no haber_no tener"
     ]
   },
   "descontar": {
@@ -5829,12 +6693,12 @@
   },
   "desfile": {
     "codigos": [
-      "E29A",
-      "E29B"
+      "E29B",
+      "E29A"
     ],
     "tags": [
-      "desfile de modas",
-      "desfile militar"
+      "desfile militar",
+      "desfile de modas"
     ]
   },
   "modas": {
@@ -5847,12 +6711,12 @@
   },
   "militar": {
     "codigos": [
-      "E29B",
-      "E452"
+      "E452",
+      "E29B"
     ],
     "tags": [
-      "desfile militar",
-      "militar"
+      "militar",
+      "desfile militar"
     ]
   },
   "desmayarse": {
@@ -5983,16 +6847,6 @@
       "deteriorado_deteriorada"
     ]
   },
-  "día": {
-    "codigos": [
-      "E2DD",
-      "E2DE"
-    ],
-    "tags": [
-      "día",
-      "día_2"
-    ]
-  },
   "diablo": {
     "codigos": [
       "E2A7"
@@ -6117,20 +6971,20 @@
       "dieciocho"
     ]
   },
-  "dieciséis": {
-    "codigos": [
-      "E2B3"
-    ],
-    "tags": [
-      "dieciséis"
-    ]
-  },
   "diecisiete": {
     "codigos": [
       "E2B2"
     ],
     "tags": [
       "diecisiete"
+    ]
+  },
+  "dieciséis": {
+    "codigos": [
+      "E2B3"
+    ],
+    "tags": [
+      "dieciséis"
     ]
   },
   "diente": {
@@ -6173,14 +7027,6 @@
       "difícil"
     ]
   },
-  "dinamarca": {
-    "codigos": [
-      "E033"
-    ],
-    "tags": [
-      "Dinamarca"
-    ]
-  },
   "diploma": {
     "codigos": [
       "E2BA"
@@ -6191,12 +7037,12 @@
   },
   "título": {
     "codigos": [
-      "E2BA",
-      "E644"
+      "E644",
+      "E2BA"
     ],
     "tags": [
-      "diploma_título",
-      "título"
+      "título",
+      "diploma_título"
     ]
   },
   "diputado": {
@@ -6391,14 +7237,6 @@
       "documento"
     ]
   },
-  "dólar": {
-    "codigos": [
-      "E2DF"
-    ],
-    "tags": [
-      "dólar"
-    ]
-  },
   "dolor": {
     "codigos": [
       "E2CC"
@@ -6421,14 +7259,6 @@
     ],
     "tags": [
       "dominó"
-    ]
-  },
-  "dónde": {
-    "codigos": [
-      "E2E0"
-    ],
-    "tags": [
-      "dónde"
     ]
   },
   "dorado": {
@@ -6569,6 +7399,40 @@
       "duro_dura"
     ]
   },
+  "débil": {
+    "codigos": [
+      "E2DC"
+    ],
+    "tags": [
+      "débil"
+    ]
+  },
+  "día": {
+    "codigos": [
+      "E2DD",
+      "E2DE"
+    ],
+    "tags": [
+      "día",
+      "día_2"
+    ]
+  },
+  "dólar": {
+    "codigos": [
+      "E2DF"
+    ],
+    "tags": [
+      "dólar"
+    ]
+  },
+  "dónde": {
+    "codigos": [
+      "E2E0"
+    ],
+    "tags": [
+      "dónde"
+    ]
+  },
   "echar": {
     "codigos": [
       "E2E1"
@@ -6591,14 +7455,6 @@
     ],
     "tags": [
       "economía"
-    ]
-  },
-  "ecuador": {
-    "codigos": [
-      "E034"
-    ],
-    "tags": [
-      "Ecuador 2"
     ]
   },
   "edad": {
@@ -6639,46 +7495,6 @@
     ],
     "tags": [
       "educado_educada"
-    ]
-  },
-  "egipto": {
-    "codigos": [
-      "E035"
-    ],
-    "tags": [
-      "Egipto 2"
-    ]
-  },
-  "bolsón": {
-    "codigos": [
-      "E036"
-    ],
-    "tags": [
-      "El Bolsón"
-    ]
-  },
-  "salvador": {
-    "codigos": [
-      "E037"
-    ],
-    "tags": [
-      "El Salvador 2"
-    ]
-  },
-  "él": {
-    "codigos": [
-      "E69C"
-    ],
-    "tags": [
-      "él_ella"
-    ]
-  },
-  "ella": {
-    "codigos": [
-      "E69C"
-    ],
-    "tags": [
-      "él_ella"
     ]
   },
   "elecciones": {
@@ -6947,18 +7763,6 @@
       "enriquecer_hacer plata"
     ]
   },
-  "plata": {
-    "codigos": [
-      "E302",
-      "E05F",
-      "E062"
-    ],
-    "tags": [
-      "enriquecer_hacer plata",
-      "La Plata",
-      "Mar del Plata"
-    ]
-  },
   "ensalada": {
     "codigos": [
       "E303"
@@ -7005,14 +7809,6 @@
     ],
     "tags": [
       "entrar_entrada"
-    ]
-  },
-  "ríos": {
-    "codigos": [
-      "E038"
-    ],
-    "tags": [
-      "Entre Ríos"
     ]
   },
   "enviar": {
@@ -7087,14 +7883,6 @@
       "escenario"
     ]
   },
-  "escocia": {
-    "codigos": [
-      "E039"
-    ],
-    "tags": [
-      "Escocia"
-    ]
-  },
   "esconder": {
     "codigos": [
       "E30E"
@@ -7141,14 +7929,14 @@
   },
   "escuela": {
     "codigos": [
+      "E314",
       "E312",
-      "E313",
-      "E314"
+      "E313"
     ],
     "tags": [
+      "escuela",
       "escuela primaria",
-      "escuela secundaria",
-      "escuela"
+      "escuela secundaria"
     ]
   },
   "primaria": {
@@ -7173,16 +7961,6 @@
     ],
     "tags": [
       "esgrima"
-    ]
-  },
-  "españa": {
-    "codigos": [
-      "E03A",
-      "E03B"
-    ],
-    "tags": [
-      "España 2",
-      "España"
     ]
   },
   "especial": {
@@ -7265,12 +8043,20 @@
       "espumadera"
     ]
   },
-  "esquel": {
+  "esquiar": {
     "codigos": [
-      "E03C"
+      "E31E"
     ],
     "tags": [
-      "Esquel"
+      "esquiar"
+    ]
+  },
+  "esquina": {
+    "codigos": [
+      "E31F"
+    ],
+    "tags": [
+      "esquina"
     ]
   },
   "esquí": {
@@ -7289,22 +8075,6 @@
       "esquí_esquíes"
     ]
   },
-  "esquiar": {
-    "codigos": [
-      "E31E"
-    ],
-    "tags": [
-      "esquiar"
-    ]
-  },
-  "esquina": {
-    "codigos": [
-      "E31F"
-    ],
-    "tags": [
-      "esquina"
-    ]
-  },
   "estacionamiento": {
     "codigos": [
       "E321"
@@ -7319,26 +8089,6 @@
     ],
     "tags": [
       "estacionamiento_estacionar"
-    ]
-  },
-  "estados": {
-    "codigos": [
-      "E03D",
-      "E03E"
-    ],
-    "tags": [
-      "Estados Unidos 2",
-      "Estados Unidos"
-    ]
-  },
-  "unidos": {
-    "codigos": [
-      "E03D",
-      "E03E"
-    ],
-    "tags": [
-      "Estados Unidos 2",
-      "Estados Unidos"
     ]
   },
   "estafar": {
@@ -7391,12 +8141,12 @@
   },
   "libertad": {
     "codigos": [
-      "E325",
-      "E401"
+      "E401",
+      "E325"
     ],
     "tags": [
-      "estatua de la libertad",
-      "libertad"
+      "libertad",
+      "estatua de la libertad"
     ]
   },
   "este": {
@@ -7421,16 +8171,6 @@
     ],
     "tags": [
       "estudiar"
-    ]
-  },
-  "europa": {
-    "codigos": [
-      "E03F",
-      "E040"
-    ],
-    "tags": [
-      "Europa 2",
-      "Europa"
     ]
   },
   "evangelista": {
@@ -7559,30 +8299,6 @@
     ],
     "tags": [
       "eyacular_semen"
-    ]
-  },
-  "ezeiza": {
-    "codigos": [
-      "E041"
-    ],
-    "tags": [
-      "Ezeiza"
-    ]
-  },
-  "fábrica": {
-    "codigos": [
-      "E35D"
-    ],
-    "tags": [
-      "fábrica"
-    ]
-  },
-  "fácil": {
-    "codigos": [
-      "E35E"
-    ],
-    "tags": [
-      "fácil"
     ]
   },
   "fallar": {
@@ -7721,14 +8437,6 @@
       "finalizar_terminar"
     ]
   },
-  "finlandia": {
-    "codigos": [
-      "E042"
-    ],
-    "tags": [
-      "Finlandia 2"
-    ]
-  },
   "fino": {
     "codigos": [
       "E33F"
@@ -7803,12 +8511,12 @@
   },
   "flauta": {
     "codigos": [
-      "E345",
-      "E346"
+      "E346",
+      "E345"
     ],
     "tags": [
-      "flauta traversa",
-      "flauta"
+      "flauta",
+      "flauta traversa"
     ]
   },
   "traversa": {
@@ -7865,22 +8573,6 @@
     ],
     "tags": [
       "fonoaudiólogo_fonoaudióloga"
-    ]
-  },
-  "formosa": {
-    "codigos": [
-      "E043"
-    ],
-    "tags": [
-      "Formosa"
-    ]
-  },
-  "fósforo": {
-    "codigos": [
-      "E35F"
-    ],
-    "tags": [
-      "fósforo"
     ]
   },
   "fotocopiadora": {
@@ -7947,30 +8639,12 @@
       "frambuesa"
     ]
   },
-  "francia": {
-    "codigos": [
-      "E044",
-      "E045"
-    ],
-    "tags": [
-      "Francia 2",
-      "Francia"
-    ]
-  },
   "frazada": {
     "codigos": [
       "E350"
     ],
     "tags": [
       "frazada"
-    ]
-  },
-  "freír": {
-    "codigos": [
-      "E352"
-    ],
-    "tags": [
-      "freír"
     ]
   },
   "fresco": {
@@ -7981,12 +8655,12 @@
       "fresco"
     ]
   },
-  "frío": {
+  "freír": {
     "codigos": [
-      "E355"
+      "E352"
     ],
     "tags": [
-      "frío"
+      "freír"
     ]
   },
   "fruta": {
@@ -8005,12 +8679,12 @@
       "frutilla"
     ]
   },
-  "fuego": {
+  "frío": {
     "codigos": [
-      "E356"
+      "E355"
     ],
     "tags": [
-      "fuego"
+      "frío"
     ]
   },
   "fuente": {
@@ -8061,16 +8735,48 @@
       "furioso_furiosa"
     ]
   },
-  "fútbol": {
+  "futuro": {
     "codigos": [
-      "E360",
-      "E361",
-      "E362"
+      "E35C"
     ],
     "tags": [
+      "futuro"
+    ]
+  },
+  "fábrica": {
+    "codigos": [
+      "E35D"
+    ],
+    "tags": [
+      "fábrica"
+    ]
+  },
+  "fácil": {
+    "codigos": [
+      "E35E"
+    ],
+    "tags": [
+      "fácil"
+    ]
+  },
+  "fósforo": {
+    "codigos": [
+      "E35F"
+    ],
+    "tags": [
+      "fósforo"
+    ]
+  },
+  "fútbol": {
+    "codigos": [
+      "E362",
+      "E360",
+      "E361"
+    ],
+    "tags": [
+      "fútbol",
       "fútbol 2",
-      "fútbol de salón",
-      "fútbol"
+      "fútbol de salón"
     ]
   },
   "salón": {
@@ -8079,14 +8785,6 @@
     ],
     "tags": [
       "fútbol de salón"
-    ]
-  },
-  "futuro": {
-    "codigos": [
-      "E35C"
-    ],
-    "tags": [
-      "futuro"
     ]
   },
   "galletita": {
@@ -8179,12 +8877,12 @@
   },
   "gato": {
     "codigos": [
-      "E36C",
-      "E36D"
+      "E36D",
+      "E36C"
     ],
     "tags": [
-      "gato montés",
-      "gato_gata"
+      "gato_gata",
+      "gato montés"
     ]
   },
   "montés": {
@@ -8355,22 +9053,6 @@
       "gracias"
     ]
   },
-  "gran": {
-    "codigos": [
-      "E046"
-    ],
-    "tags": [
-      "Gran Bretaña"
-    ]
-  },
-  "bretaña": {
-    "codigos": [
-      "E046"
-    ],
-    "tags": [
-      "Gran Bretaña"
-    ]
-  },
   "grande": {
     "codigos": [
       "E37F"
@@ -8387,16 +9069,6 @@
       "gratis"
     ]
   },
-  "grecia": {
-    "codigos": [
-      "E047",
-      "E048"
-    ],
-    "tags": [
-      "Grecia 2",
-      "Grecia"
-    ]
-  },
   "gris": {
     "codigos": [
       "E381"
@@ -8411,14 +9083,6 @@
     ],
     "tags": [
       "gritar"
-    ]
-  },
-  "groenlandia": {
-    "codigos": [
-      "E049"
-    ],
-    "tags": [
-      "Groenlandia 2"
     ]
   },
   "grueso": {
@@ -8469,14 +9133,6 @@
       "guardar"
     ]
   },
-  "guatemala": {
-    "codigos": [
-      "E04A"
-    ],
-    "tags": [
-      "Guatemala 2"
-    ]
-  },
   "guerra": {
     "codigos": [
       "E388"
@@ -8525,14 +9181,6 @@
       "gustar"
     ]
   },
-  "guyana": {
-    "codigos": [
-      "E04B"
-    ],
-    "tags": [
-      "Guyana 2"
-    ]
-  },
   "haber": {
     "codigos": [
       "E38E",
@@ -8563,20 +9211,12 @@
   },
   "poco": {
     "codigos": [
-      "E390",
-      "E51F"
+      "E51F",
+      "E390"
     ],
     "tags": [
-      "hace poco",
-      "poco"
-    ]
-  },
-  "haití": {
-    "codigos": [
-      "E04C"
-    ],
-    "tags": [
-      "Haití 2"
+      "poco",
+      "hace poco"
     ]
   },
   "hamaca": {
@@ -8715,14 +9355,6 @@
       "hoja"
     ]
   },
-  "holanda": {
-    "codigos": [
-      "E04D"
-    ],
-    "tags": [
-      "Holanda"
-    ]
-  },
   "hombre": {
     "codigos": [
       "E39F"
@@ -8769,14 +9401,6 @@
     ],
     "tags": [
       "hondo_profundo"
-    ]
-  },
-  "honduras": {
-    "codigos": [
-      "E04E"
-    ],
-    "tags": [
-      "Honduras 2"
     ]
   },
   "hongo": {
@@ -8829,12 +9453,12 @@
   },
   "hotel": {
     "codigos": [
-      "E3A9",
-      "E3AA"
+      "E3AA",
+      "E3A9"
     ],
     "tags": [
-      "hotel alojamiento",
-      "hotel"
+      "hotel",
+      "hotel alojamiento"
     ]
   },
   "alojamiento": {
@@ -8899,14 +9523,6 @@
     ],
     "tags": [
       "húmedo_húmeda_mojado_mojada"
-    ]
-  },
-  "hungría": {
-    "codigos": [
-      "E04F"
-    ],
-    "tags": [
-      "Hungría 2"
     ]
   },
   "identidad": {
@@ -9021,16 +9637,6 @@
       "imprenta"
     ]
   },
-  "india": {
-    "codigos": [
-      "E050",
-      "E051"
-    ],
-    "tags": [
-      "India 2",
-      "India"
-    ]
-  },
   "indicar": {
     "codigos": [
       "E3B9"
@@ -9085,14 +9691,6 @@
     ],
     "tags": [
       "ingeniero_ingeniera"
-    ]
-  },
-  "inglaterra": {
-    "codigos": [
-      "E052"
-    ],
-    "tags": [
-      "Inglaterra 2"
     ]
   },
   "inocente": {
@@ -9199,14 +9797,30 @@
       "inteligencia_inteligente"
     ]
   },
-  "interés": {
+  "interesante": {
     "codigos": [
-      "E3C7",
       "E3C4"
     ],
     "tags": [
-      "interés_porcentaje",
       "interesante_interés"
+    ]
+  },
+  "interés": {
+    "codigos": [
+      "E3C4",
+      "E3C7"
+    ],
+    "tags": [
+      "interesante_interés",
+      "interés_porcentaje"
+    ]
+  },
+  "interrumpir": {
+    "codigos": [
+      "E3C6"
+    ],
+    "tags": [
+      "interrumpir"
     ]
   },
   "porcentaje": {
@@ -9215,14 +9829,6 @@
     ],
     "tags": [
       "interés_porcentaje"
-    ]
-  },
-  "interesante": {
-    "codigos": [
-      "E3C4"
-    ],
-    "tags": [
-      "interesante_interés"
     ]
   },
   "intérprete": {
@@ -9247,14 +9853,6 @@
     ],
     "tags": [
       "intérprete_traductor_traductora"
-    ]
-  },
-  "interrumpir": {
-    "codigos": [
-      "E3C6"
-    ],
-    "tags": [
-      "interrumpir"
     ]
   },
   "inundación": {
@@ -9305,48 +9903,12 @@
       "ir"
     ]
   },
-  "irán": {
-    "codigos": [
-      "E054"
-    ],
-    "tags": [
-      "Irán 2"
-    ]
-  },
-  "irlanda": {
-    "codigos": [
-      "E053"
-    ],
-    "tags": [
-      "Irlanda 2"
-    ]
-  },
   "isla": {
     "codigos": [
       "E3CF"
     ],
     "tags": [
       "isla"
-    ]
-  },
-  "israel": {
-    "codigos": [
-      "E055",
-      "E056"
-    ],
-    "tags": [
-      "Israel 2",
-      "Israel"
-    ]
-  },
-  "italia": {
-    "codigos": [
-      "E057",
-      "E058"
-    ],
-    "tags": [
-      "Italia 2",
-      "Italia"
     ]
   },
   "izquierda": {
@@ -9357,14 +9919,6 @@
       "izquierda"
     ]
   },
-  "jabalí": {
-    "codigos": [
-      "E3D2"
-    ],
-    "tags": [
-      "jabalí"
-    ]
-  },
   "jabalina": {
     "codigos": [
       "E3D1"
@@ -9373,20 +9927,20 @@
       "jabalina"
     ]
   },
+  "jabalí": {
+    "codigos": [
+      "E3D2"
+    ],
+    "tags": [
+      "jabalí"
+    ]
+  },
   "jabón": {
     "codigos": [
       "E3D3"
     ],
     "tags": [
       "jabón"
-    ]
-  },
-  "jamaica": {
-    "codigos": [
-      "E059"
-    ],
-    "tags": [
-      "Jamaica"
     ]
   },
   "jamás": {
@@ -9413,14 +9967,6 @@
       "jamón"
     ]
   },
-  "japón": {
-    "codigos": [
-      "E05A"
-    ],
-    "tags": [
-      "Japón 2"
-    ]
-  },
   "jarabe": {
     "codigos": [
       "E3D6"
@@ -9443,22 +9989,6 @@
     ],
     "tags": [
       "jefe_jefea"
-    ]
-  },
-  "jesucristo": {
-    "codigos": [
-      "E05B"
-    ],
-    "tags": [
-      "Jesucristo_Jesús"
-    ]
-  },
-  "jesús": {
-    "codigos": [
-      "E05B"
-    ],
-    "tags": [
-      "Jesucristo_Jesús"
     ]
   },
   "jirafa": {
@@ -9565,14 +10095,6 @@
       "jugo"
     ]
   },
-  "jujuy": {
-    "codigos": [
-      "E05C"
-    ],
-    "tags": [
-      "Jujuy"
-    ]
-  },
   "julio": {
     "codigos": [
       "E3E1"
@@ -9603,30 +10125,6 @@
     ],
     "tags": [
       "karate"
-    ]
-  },
-  "kennedy": {
-    "codigos": [
-      "E05D"
-    ],
-    "tags": [
-      "Kennedy"
-    ]
-  },
-  "pampa": {
-    "codigos": [
-      "E05E"
-    ],
-    "tags": [
-      "La Pampa"
-    ]
-  },
-  "rioja": {
-    "codigos": [
-      "E060"
-    ],
-    "tags": [
-      "La Rioja"
     ]
   },
   "lacio": {
@@ -9675,14 +10173,6 @@
     ],
     "tags": [
       "lancha"
-    ]
-  },
-  "lápiz": {
-    "codigos": [
-      "E421"
-    ],
-    "tags": [
-      "lápiz"
     ]
   },
   "largo": {
@@ -9739,12 +10229,12 @@
   },
   "piso": {
     "codigos": [
-      "E3ED",
-      "E511"
+      "E511",
+      "E3ED"
     ],
     "tags": [
-      "lavar piso",
-      "piso"
+      "piso",
+      "lavar piso"
     ]
   },
   "platos": {
@@ -9757,14 +10247,14 @@
   },
   "ropa": {
     "codigos": [
+      "E66E",
       "E3EF",
-      "E601",
-      "E66E"
+      "E601"
     ],
     "tags": [
+      "vestir_se_ropa",
       "lavar ropa",
-      "tender_colgar ropa",
-      "vestir_se_ropa"
+      "tender_colgar ropa"
     ]
   },
   "lavarropas": {
@@ -9867,14 +10357,6 @@
       "lentes de contacto"
     ]
   },
-  "león": {
-    "codigos": [
-      "E400"
-    ],
-    "tags": [
-      "león"
-    ]
-  },
   "leopardo": {
     "codigos": [
       "E3FB"
@@ -9915,6 +10397,14 @@
     ],
     "tags": [
       "ley"
+    ]
+  },
+  "león": {
+    "codigos": [
+      "E400"
+    ],
+    "tags": [
+      "león"
     ]
   },
   "libre": {
@@ -9975,14 +10465,6 @@
       "limitar_límite_vencimiento"
     ]
   },
-  "limón": {
-    "codigos": [
-      "E40A"
-    ],
-    "tags": [
-      "limón"
-    ]
-  },
   "limpiar": {
     "codigos": [
       "E408"
@@ -10007,6 +10489,14 @@
       "limpio_limpia"
     ]
   },
+  "limón": {
+    "codigos": [
+      "E40A"
+    ],
+    "tags": [
+      "limón"
+    ]
+  },
   "lindo": {
     "codigos": [
       "E40B"
@@ -10021,14 +10511,6 @@
     ],
     "tags": [
       "lindo_linda"
-    ]
-  },
-  "línea": {
-    "codigos": [
-      "E422"
-    ],
-    "tags": [
-      "línea"
     ]
   },
   "lingüista": {
@@ -10121,12 +10603,12 @@
   },
   "lobo": {
     "codigos": [
-      "E416",
-      "E695"
+      "E695",
+      "E416"
     ],
     "tags": [
-      "lobo marino",
-      "zorro_lobo"
+      "zorro_lobo",
+      "lobo marino"
     ]
   },
   "marino": {
@@ -10233,6 +10715,22 @@
       "luz"
     ]
   },
+  "lápiz": {
+    "codigos": [
+      "E421"
+    ],
+    "tags": [
+      "lápiz"
+    ]
+  },
+  "línea": {
+    "codigos": [
+      "E422"
+    ],
+    "tags": [
+      "línea"
+    ]
+  },
   "madrastra": {
     "codigos": [
       "E423"
@@ -10289,14 +10787,6 @@
       "malo_mala"
     ]
   },
-  "malvinas": {
-    "codigos": [
-      "E061"
-    ],
-    "tags": [
-      "Malvinas"
-    ]
-  },
   "mamá": {
     "codigos": [
       "E429"
@@ -10339,40 +10829,12 @@
       "manzana"
     ]
   },
-  "mañana": {
-    "codigos": [
-      "E439",
-      "E43A"
-    ],
-    "tags": [
-      "mañana",
-      "mañana_2"
-    ]
-  },
   "mapa": {
     "codigos": [
       "E42D"
     ],
     "tags": [
       "mapa"
-    ]
-  },
-  "motor": {
-    "codigos": [
-      "E478"
-    ],
-    "tags": [
-      "máquina_motor"
-    ]
-  },
-  "mar": {
-    "codigos": [
-      "E062",
-      "E42E"
-    ],
-    "tags": [
-      "Mar del Plata",
-      "mar"
     ]
   },
   "mara": {
@@ -10447,20 +10909,22 @@
       "mate"
     ]
   },
-  "matemática": {
-    "codigos": [
-      "E063"
-    ],
-    "tags": [
-      "Matemática"
-    ]
-  },
   "mayo": {
     "codigos": [
       "E438"
     ],
     "tags": [
       "mayo"
+    ]
+  },
+  "mañana": {
+    "codigos": [
+      "E439",
+      "E43A"
+    ],
+    "tags": [
+      "mañana",
+      "mañana_2"
     ]
   },
   "medialuna": {
@@ -10477,38 +10941,6 @@
     ],
     "tags": [
       "medias"
-    ]
-  },
-  "médico": {
-    "codigos": [
-      "E47B"
-    ],
-    "tags": [
-      "médico_médica_doctor_doctora"
-    ]
-  },
-  "médica": {
-    "codigos": [
-      "E47B"
-    ],
-    "tags": [
-      "médico_médica_doctor_doctora"
-    ]
-  },
-  "doctor": {
-    "codigos": [
-      "E47B"
-    ],
-    "tags": [
-      "médico_médica_doctor_doctora"
-    ]
-  },
-  "doctora": {
-    "codigos": [
-      "E47B"
-    ],
-    "tags": [
-      "médico_médica_doctor_doctora"
     ]
   },
   "mediodía": {
@@ -10591,22 +11023,6 @@
       "melón"
     ]
   },
-  "mendoza": {
-    "codigos": [
-      "E064"
-    ],
-    "tags": [
-      "Mendoza"
-    ]
-  },
-  "menem": {
-    "codigos": [
-      "E065"
-    ],
-    "tags": [
-      "Menem"
-    ]
-  },
   "menstruación": {
     "codigos": [
       "E445"
@@ -10649,12 +11065,12 @@
   },
   "pera": {
     "codigos": [
-      "E448",
-      "E4EE"
+      "E4EE",
+      "E448"
     ],
     "tags": [
-      "mentón_pera",
-      "pera"
+      "pera",
+      "mentón_pera"
     ]
   },
   "mes": {
@@ -10705,16 +11121,6 @@
       "metro"
     ]
   },
-  "méxico": {
-    "codigos": [
-      "E06A",
-      "E06B"
-    ],
-    "tags": [
-      "México 2",
-      "México"
-    ]
-  },
   "microscopio": {
     "codigos": [
       "E44E"
@@ -10731,22 +11137,6 @@
       "miedo"
     ]
   },
-  "miércoles": {
-    "codigos": [
-      "E45B"
-    ],
-    "tags": [
-      "miércoles"
-    ]
-  },
-  "milán": {
-    "codigos": [
-      "E066"
-    ],
-    "tags": [
-      "Milán"
-    ]
-  },
   "milanesa": {
     "codigos": [
       "E451"
@@ -10755,20 +11145,20 @@
       "milanesa"
     ]
   },
-  "millón": {
-    "codigos": [
-      "E454"
-    ],
-    "tags": [
-      "millón"
-    ]
-  },
   "millones": {
     "codigos": [
       "E453"
     ],
     "tags": [
       "millones"
+    ]
+  },
+  "millón": {
+    "codigos": [
+      "E454"
+    ],
+    "tags": [
+      "millón"
     ]
   },
   "mimoso": {
@@ -10811,30 +11201,6 @@
       "minuto"
     ]
   },
-  "mío": {
-    "codigos": [
-      "E47C"
-    ],
-    "tags": [
-      "mío_mía_a mí"
-    ]
-  },
-  "mía": {
-    "codigos": [
-      "E47C"
-    ],
-    "tags": [
-      "mío_mía_a mí"
-    ]
-  },
-  "mí": {
-    "codigos": [
-      "E47C"
-    ],
-    "tags": [
-      "mío_mía_a mí"
-    ]
-  },
   "mirar": {
     "codigos": [
       "E458"
@@ -10851,20 +11217,20 @@
       "misa"
     ]
   },
-  "misiones": {
-    "codigos": [
-      "E067"
-    ],
-    "tags": [
-      "Misiones"
-    ]
-  },
   "mitad": {
     "codigos": [
       "E45A"
     ],
     "tags": [
       "mitad"
+    ]
+  },
+  "miércoles": {
+    "codigos": [
+      "E45B"
+    ],
+    "tags": [
+      "miércoles"
     ]
   },
   "mochila": {
@@ -10977,14 +11343,6 @@
     ],
     "tags": [
       "montaña"
-    ]
-  },
-  "montevideo": {
-    "codigos": [
-      "E068"
-    ],
-    "tags": [
-      "Montevideo 2"
     ]
   },
   "morir": {
@@ -11147,28 +11505,12 @@
       "mundo_universo"
     ]
   },
-  "municipalidad": {
-    "codigos": [
-      "E069"
-    ],
-    "tags": [
-      "Municipalidad"
-    ]
-  },
   "museo": {
     "codigos": [
       "E473"
     ],
     "tags": [
       "museo"
-    ]
-  },
-  "música": {
-    "codigos": [
-      "E47D"
-    ],
-    "tags": [
-      "música"
     ]
   },
   "musulmán": {
@@ -11185,6 +11527,78 @@
     ],
     "tags": [
       "mutisia"
+    ]
+  },
+  "motor": {
+    "codigos": [
+      "E478"
+    ],
+    "tags": [
+      "máquina_motor"
+    ]
+  },
+  "médico": {
+    "codigos": [
+      "E47B"
+    ],
+    "tags": [
+      "médico_médica_doctor_doctora"
+    ]
+  },
+  "médica": {
+    "codigos": [
+      "E47B"
+    ],
+    "tags": [
+      "médico_médica_doctor_doctora"
+    ]
+  },
+  "doctor": {
+    "codigos": [
+      "E47B"
+    ],
+    "tags": [
+      "médico_médica_doctor_doctora"
+    ]
+  },
+  "doctora": {
+    "codigos": [
+      "E47B"
+    ],
+    "tags": [
+      "médico_médica_doctor_doctora"
+    ]
+  },
+  "mío": {
+    "codigos": [
+      "E47C"
+    ],
+    "tags": [
+      "mío_mía_a mí"
+    ]
+  },
+  "mía": {
+    "codigos": [
+      "E47C"
+    ],
+    "tags": [
+      "mío_mía_a mí"
+    ]
+  },
+  "mí": {
+    "codigos": [
+      "E47C"
+    ],
+    "tags": [
+      "mío_mía_a mí"
+    ]
+  },
+  "música": {
+    "codigos": [
+      "E47D"
+    ],
+    "tags": [
+      "música"
     ]
   },
   "nacer": {
@@ -11233,6 +11647,16 @@
     ],
     "tags": [
       "naranja"
+    ]
+  },
+  "nariz": {
+    "codigos": [
+      "E483",
+      "E6A4"
+    ],
+    "tags": [
+      "nariz",
+      "“nariz parada”"
     ]
   },
   "natación": {
@@ -11291,38 +11715,12 @@
       "negociar_negocio"
     ]
   },
-  "negro": {
-    "codigos": [
-      "E489",
-      "E084"
-    ],
-    "tags": [
-      "negro",
-      "Río Negro"
-    ]
-  },
   "nervioso": {
     "codigos": [
       "E48A"
     ],
     "tags": [
       "nervioso"
-    ]
-  },
-  "neuquén": {
-    "codigos": [
-      "E06C"
-    ],
-    "tags": [
-      "Neuquén"
-    ]
-  },
-  "nicaragua": {
-    "codigos": [
-      "E06D"
-    ],
-    "tags": [
-      "Nicaragua 2"
     ]
   },
   "nieto": {
@@ -11391,14 +11789,6 @@
       "nombre"
     ]
   },
-  "noruega": {
-    "codigos": [
-      "E06E"
-    ],
-    "tags": [
-      "Noruega 2"
-    ]
-  },
   "nosotros": {
     "codigos": [
       "E494"
@@ -11455,34 +11845,6 @@
       "nudo"
     ]
   },
-  "nueva": {
-    "codigos": [
-      "E06F",
-      "E070",
-      "E49B"
-    ],
-    "tags": [
-      "Nueva York",
-      "Nueva Zelanda 2",
-      "nuevo_nueva"
-    ]
-  },
-  "york": {
-    "codigos": [
-      "E06F"
-    ],
-    "tags": [
-      "Nueva York"
-    ]
-  },
-  "zelanda": {
-    "codigos": [
-      "E070"
-    ],
-    "tags": [
-      "Nueva Zelanda 2"
-    ]
-  },
   "nueve": {
     "codigos": [
       "E49A"
@@ -11515,44 +11877,12 @@
       "número"
     ]
   },
-  "ñandú": {
-    "codigos": [
-      "E69D"
-    ],
-    "tags": [
-      "ñandú_avestruz"
-    ]
-  },
-  "avestruz": {
-    "codigos": [
-      "E69D"
-    ],
-    "tags": [
-      "ñandú_avestruz"
-    ]
-  },
-  "ñoquis": {
-    "codigos": [
-      "E69E"
-    ],
-    "tags": [
-      "ñoquis"
-    ]
-  },
   "obligación": {
     "codigos": [
       "E49E"
     ],
     "tags": [
       "obligación"
-    ]
-  },
-  "oceanía": {
-    "codigos": [
-      "E071"
-    ],
-    "tags": [
-      "Oceanía 2"
     ]
   },
   "ochenta": {
@@ -11619,14 +11949,6 @@
       "ofender_ofendido"
     ]
   },
-  "oyente": {
-    "codigos": [
-      "E4B5"
-    ],
-    "tags": [
-      "oír_oyente"
-    ]
-  },
   "ojo": {
     "codigos": [
       "E4A5"
@@ -11657,16 +11979,6 @@
     ],
     "tags": [
       "olvidar"
-    ]
-  },
-  "ómnibus": {
-    "codigos": [
-      "E69F",
-      "E607"
-    ],
-    "tags": [
-      "ómnibus",
-      "terminal de ómnibus"
     ]
   },
   "once": {
@@ -11791,6 +12103,14 @@
       "ovni"
     ]
   },
+  "oyente": {
+    "codigos": [
+      "E4B5"
+    ],
+    "tags": [
+      "oír_oyente"
+    ]
+  },
   "paciencia": {
     "codigos": [
       "E4B6"
@@ -11829,22 +12149,6 @@
     ],
     "tags": [
       "pagar"
-    ]
-  },
-  "país": {
-    "codigos": [
-      "E4E0"
-    ],
-    "tags": [
-      "país"
-    ]
-  },
-  "pájaro": {
-    "codigos": [
-      "E54D"
-    ],
-    "tags": [
-      "pájaro"
     ]
   },
   "palabra": {
@@ -11887,14 +12191,6 @@
       "pan"
     ]
   },
-  "panamá": {
-    "codigos": [
-      "E072"
-    ],
-    "tags": [
-      "Panamá 2"
-    ]
-  },
   "panqueque": {
     "codigos": [
       "E4BF"
@@ -11911,44 +12207,12 @@
       "pantalón"
     ]
   },
-  "pañal": {
-    "codigos": [
-      "E4E1"
-    ],
-    "tags": [
-      "pañal"
-    ]
-  },
   "papa": {
     "codigos": [
       "E4C1"
     ],
     "tags": [
       "papa"
-    ]
-  },
-  "papá": {
-    "codigos": [
-      "E4C6"
-    ],
-    "tags": [
-      "papá_padre_padres"
-    ]
-  },
-  "padre": {
-    "codigos": [
-      "E4C6"
-    ],
-    "tags": [
-      "papá_padre_padres"
-    ]
-  },
-  "padres": {
-    "codigos": [
-      "E4C6"
-    ],
-    "tags": [
-      "papá_padre_padres"
     ]
   },
   "papas": {
@@ -11991,6 +12255,30 @@
       "paperas"
     ]
   },
+  "papá": {
+    "codigos": [
+      "E4C6"
+    ],
+    "tags": [
+      "papá_padre_padres"
+    ]
+  },
+  "padre": {
+    "codigos": [
+      "E4C6"
+    ],
+    "tags": [
+      "papá_padre_padres"
+    ]
+  },
+  "padres": {
+    "codigos": [
+      "E4C6"
+    ],
+    "tags": [
+      "papá_padre_padres"
+    ]
+  },
   "paquete": {
     "codigos": [
       "E4C7"
@@ -12001,12 +12289,12 @@
   },
   "siempre": {
     "codigos": [
-      "E4C8",
-      "E5BD"
+      "E5BD",
+      "E4C8"
     ],
     "tags": [
-      "para siempre",
-      "siempre"
+      "siempre",
+      "para siempre"
     ]
   },
   "paracaidismo": {
@@ -12039,14 +12327,6 @@
     ],
     "tags": [
       "paraguas"
-    ]
-  },
-  "paraguay": {
-    "codigos": [
-      "E073"
-    ],
-    "tags": [
-      "Paraguay"
     ]
   },
   "parece": {
@@ -12097,22 +12377,6 @@
       "pareja"
     ]
   },
-  "paréntesis": {
-    "codigos": [
-      "E4D2"
-    ],
-    "tags": [
-      "paréntesis"
-    ]
-  },
-  "parís": {
-    "codigos": [
-      "E074"
-    ],
-    "tags": [
-      "París"
-    ]
-  },
   "parrilla": {
     "codigos": [
       "E4D0"
@@ -12129,36 +12393,20 @@
       "partir"
     ]
   },
+  "paréntesis": {
+    "codigos": [
+      "E4D2"
+    ],
+    "tags": [
+      "paréntesis"
+    ]
+  },
   "pastilla": {
     "codigos": [
       "E4D4"
     ],
     "tags": [
       "pastilla"
-    ]
-  },
-  "pastor": {
-    "codigos": [
-      "E075"
-    ],
-    "tags": [
-      "Pastor protestante"
-    ]
-  },
-  "protestante": {
-    "codigos": [
-      "E075"
-    ],
-    "tags": [
-      "Pastor protestante"
-    ]
-  },
-  "patagonia": {
-    "codigos": [
-      "E076"
-    ],
-    "tags": [
-      "Patagonia"
     ]
   },
   "patear": {
@@ -12201,6 +12449,14 @@
       "pato"
     ]
   },
+  "patrullero": {
+    "codigos": [
+      "E4D9"
+    ],
+    "tags": [
+      "patrullero"
+    ]
+  },
   "patrón": {
     "codigos": [
       "E4DA"
@@ -12217,14 +12473,6 @@
       "patrón_patróna"
     ]
   },
-  "patrullero": {
-    "codigos": [
-      "E4D9"
-    ],
-    "tags": [
-      "patrullero"
-    ]
-  },
   "pava": {
     "codigos": [
       "E4DB"
@@ -12235,12 +12483,12 @@
   },
   "pavo": {
     "codigos": [
-      "E4DC",
-      "E4DD"
+      "E4DD",
+      "E4DC"
     ],
     "tags": [
-      "pavo real",
-      "pavo"
+      "pavo",
+      "pavo real"
     ]
   },
   "real": {
@@ -12291,6 +12539,22 @@
       "payaso"
     ]
   },
+  "país": {
+    "codigos": [
+      "E4E0"
+    ],
+    "tags": [
+      "país"
+    ]
+  },
+  "pañal": {
+    "codigos": [
+      "E4E1"
+    ],
+    "tags": [
+      "pañal"
+    ]
+  },
   "pecado": {
     "codigos": [
       "E4E2"
@@ -12325,12 +12589,12 @@
   },
   "pegar": {
     "codigos": [
-      "E4E4",
-      "E4E5"
+      "E4E5",
+      "E4E4"
     ],
     "tags": [
-      "pegamento_pegar",
-      "pegar"
+      "pegar",
+      "pegamento_pegar"
     ]
   },
   "pehuén": {
@@ -12517,14 +12781,6 @@
       "permutar_trueque"
     ]
   },
-  "perón": {
-    "codigos": [
-      "E077"
-    ],
-    "tags": [
-      "Perón"
-    ]
-  },
   "peronismo": {
     "codigos": [
       "E4F8"
@@ -12589,14 +12845,6 @@
     "tags": [
       "personas_gente",
       "público_gente"
-    ]
-  },
-  "perú": {
-    "codigos": [
-      "E078"
-    ],
-    "tags": [
-      "Perú 2"
     ]
   },
   "pesado": {
@@ -12777,12 +13025,12 @@
   },
   "pintor": {
     "codigos": [
-      "E50D",
-      "E50E"
+      "E50E",
+      "E50D"
     ],
     "tags": [
-      "pintar_pintor",
-      "pintor"
+      "pintor",
+      "pintar_pintor"
     ]
   },
   "piojo": {
@@ -12835,22 +13083,22 @@
   },
   "plancha": {
     "codigos": [
-      "E515",
-      "E516"
+      "E516",
+      "E515"
     ],
     "tags": [
-      "plancha a vela_wind surf",
-      "plancha"
+      "plancha",
+      "plancha a vela_wind surf"
     ]
   },
   "vela": {
     "codigos": [
-      "E515",
-      "E65D"
+      "E65D",
+      "E515"
     ],
     "tags": [
-      "plancha a vela_wind surf",
-      "vela"
+      "vela",
+      "plancha a vela_wind surf"
     ]
   },
   "wind": {
@@ -12863,20 +13111,12 @@
   },
   "surf": {
     "codigos": [
-      "E515",
-      "E5E8"
+      "E5E8",
+      "E515"
     ],
     "tags": [
-      "plancha a vela_wind surf",
-      "surf_tabla"
-    ]
-  },
-  "plástico": {
-    "codigos": [
-      "E51B"
-    ],
-    "tags": [
-      "plástico"
+      "surf_tabla",
+      "plancha a vela_wind surf"
     ]
   },
   "plato": {
@@ -12909,6 +13149,14 @@
     ],
     "tags": [
       "plomero"
+    ]
+  },
+  "plástico": {
+    "codigos": [
+      "E51B"
+    ],
+    "tags": [
+      "plástico"
     ]
   },
   "pobre": {
@@ -12977,6 +13225,14 @@
       "policía"
     ]
   },
+  "pollera": {
+    "codigos": [
+      "E524"
+    ],
+    "tags": [
+      "pollera"
+    ]
+  },
   "político": {
     "codigos": [
       "E525"
@@ -12991,22 +13247,6 @@
     ],
     "tags": [
       "político_política"
-    ]
-  },
-  "pollera": {
-    "codigos": [
-      "E524"
-    ],
-    "tags": [
-      "pollera"
-    ]
-  },
-  "polonia": {
-    "codigos": [
-      "E079"
-    ],
-    "tags": [
-      "Polonia 2"
     ]
   },
   "ejemplo": {
@@ -13035,14 +13275,14 @@
   },
   "qué": {
     "codigos": [
+      "E558",
       "E529",
-      "E557",
-      "E558"
+      "E557"
     ],
     "tags": [
+      "qué",
       "por qué",
-      "qué te importa",
-      "qué"
+      "qué te importa"
     ]
   },
   "portatel": {
@@ -13067,16 +13307,6 @@
     ],
     "tags": [
       "portero_portera"
-    ]
-  },
-  "portugal": {
-    "codigos": [
-      "E07A",
-      "E07B"
-    ],
-    "tags": [
-      "Portugal 2",
-      "Portugal"
     ]
   },
   "practicar": {
@@ -13185,24 +13415,24 @@
   },
   "primera": {
     "codigos": [
-      "E535",
-      "E536"
+      "E536",
+      "E535"
     ],
     "tags": [
-      "primera vez",
-      "primero_primera"
+      "primero_primera",
+      "primera vez"
     ]
   },
   "vez": {
     "codigos": [
       "E535",
-      "E575",
-      "E5AD"
+      "E5AD",
+      "E575"
     ],
     "tags": [
       "primera vez",
-      "repetir_otra vez",
-      "segunda vez"
+      "segunda vez",
+      "repetir_otra vez"
     ]
   },
   "primero": {
@@ -13357,14 +13587,6 @@
       "psicólogo_psicóloga_psicología"
     ]
   },
-  "público": {
-    "codigos": [
-      "E54E"
-    ],
-    "tags": [
-      "público_gente"
-    ]
-  },
   "pudú": {
     "codigos": [
       "E542"
@@ -13387,26 +13609,6 @@
     ],
     "tags": [
       "puente"
-    ]
-  },
-  "puerto": {
-    "codigos": [
-      "E07C"
-    ],
-    "tags": [
-      "Puerto Rico 2"
-    ]
-  },
-  "rico": {
-    "codigos": [
-      "E07C",
-      "E584",
-      "E585"
-    ],
-    "tags": [
-      "Puerto Rico 2",
-      "rico_rica_privado",
-      "rico_rica_sabroso_sabrosa"
     ]
   },
   "pull": {
@@ -13481,12 +13683,20 @@
       "puré"
     ]
   },
-  "importa": {
+  "pájaro": {
     "codigos": [
-      "E557"
+      "E54D"
     ],
     "tags": [
-      "qué te importa"
+      "pájaro"
+    ]
+  },
+  "público": {
+    "codigos": [
+      "E54E"
+    ],
+    "tags": [
+      "público_gente"
     ]
   },
   "quebrar": {
@@ -13521,14 +13731,6 @@
       "queso"
     ]
   },
-  "quién": {
-    "codigos": [
-      "E556"
-    ],
-    "tags": [
-      "quién"
-    ]
-  },
   "quilo": {
     "codigos": [
       "E553"
@@ -13545,14 +13747,6 @@
       "quilo_kilo"
     ]
   },
-  "química": {
-    "codigos": [
-      "E559"
-    ],
-    "tags": [
-      "química_ciencias"
-    ]
-  },
   "quince": {
     "codigos": [
       "E554"
@@ -13567,6 +13761,30 @@
     ],
     "tags": [
       "quinientos"
+    ]
+  },
+  "quién": {
+    "codigos": [
+      "E556"
+    ],
+    "tags": [
+      "quién"
+    ]
+  },
+  "importa": {
+    "codigos": [
+      "E557"
+    ],
+    "tags": [
+      "qué te importa"
+    ]
+  },
+  "química": {
+    "codigos": [
+      "E559"
+    ],
+    "tags": [
+      "química_ciencias"
     ]
   },
   "radar": {
@@ -13609,28 +13827,12 @@
       "radio portátil"
     ]
   },
-  "raíz": {
-    "codigos": [
-      "E564"
-    ],
-    "tags": [
-      "raíz"
-    ]
-  },
   "rallar": {
     "codigos": [
       "E55D"
     ],
     "tags": [
       "rallar"
-    ]
-  },
-  "rápido": {
-    "codigos": [
-      "E594"
-    ],
-    "tags": [
-      "rápido"
     ]
   },
   "raro": {
@@ -13711,6 +13913,14 @@
     ],
     "tags": [
       "raza negra"
+    ]
+  },
+  "raíz": {
+    "codigos": [
+      "E564"
+    ],
+    "tags": [
+      "raíz"
     ]
   },
   "rechazar": {
@@ -13809,22 +14019,6 @@
       "reino_corona"
     ]
   },
-  "reír": {
-    "codigos": [
-      "E583"
-    ],
-    "tags": [
-      "reír_risa"
-    ]
-  },
-  "risa": {
-    "codigos": [
-      "E583"
-    ],
-    "tags": [
-      "reír_risa"
-    ]
-  },
   "remar": {
     "codigos": [
       "E56F"
@@ -13887,22 +14081,6 @@
     ],
     "tags": [
       "representante"
-    ]
-  },
-  "república": {
-    "codigos": [
-      "E07D"
-    ],
-    "tags": [
-      "República Dominicana 2"
-    ]
-  },
-  "dominicana": {
-    "codigos": [
-      "E07D"
-    ],
-    "tags": [
-      "República Dominicana 2"
     ]
   },
   "resbalar": {
@@ -14033,6 +14211,22 @@
       "revista"
     ]
   },
+  "reír": {
+    "codigos": [
+      "E583"
+    ],
+    "tags": [
+      "reír_risa"
+    ]
+  },
+  "risa": {
+    "codigos": [
+      "E583"
+    ],
+    "tags": [
+      "reír_risa"
+    ]
+  },
   "privado": {
     "codigos": [
       "E584"
@@ -14079,40 +14273,6 @@
     ],
     "tags": [
       "rinoceronte"
-    ]
-  },
-  "río": {
-    "codigos": [
-      "E084",
-      "E595"
-    ],
-    "tags": [
-      "Río Negro",
-      "río"
-    ]
-  },
-  "rivadavia": {
-    "codigos": [
-      "E07E"
-    ],
-    "tags": [
-      "Rivadavia"
-    ]
-  },
-  "river": {
-    "codigos": [
-      "E07F"
-    ],
-    "tags": [
-      "River Plate"
-    ]
-  },
-  "plate": {
-    "codigos": [
-      "E07F"
-    ],
-    "tags": [
-      "River Plate"
     ]
   },
   "rodear": {
@@ -14163,22 +14323,6 @@
     ],
     "tags": [
       "rosa_rosado"
-    ]
-  },
-  "rosario": {
-    "codigos": [
-      "E080"
-    ],
-    "tags": [
-      "Rosario"
-    ]
-  },
-  "rosas": {
-    "codigos": [
-      "E081"
-    ],
-    "tags": [
-      "Rosas"
     ]
   },
   "rubio": {
@@ -14237,16 +14381,6 @@
       "rumor"
     ]
   },
-  "rusia": {
-    "codigos": [
-      "E082",
-      "E083"
-    ],
-    "tags": [
-      "Rusia 2",
-      "Rusia"
-    ]
-  },
   "ruta": {
     "codigos": [
       "E593"
@@ -14255,20 +14389,12 @@
       "ruta"
     ]
   },
-  "sábado": {
+  "rápido": {
     "codigos": [
-      "E5EA"
+      "E594"
     ],
     "tags": [
-      "sábado"
-    ]
-  },
-  "sábana": {
-    "codigos": [
-      "E5EB"
-    ],
-    "tags": [
-      "sábana"
+      "rápido"
     ]
   },
   "saber": {
@@ -14375,32 +14501,6 @@
       "salsa"
     ]
   },
-  "salta": {
-    "codigos": [
-      "E085"
-    ],
-    "tags": [
-      "Salta"
-    ]
-  },
-  "saltar": {
-    "codigos": [
-      "E086",
-      "E5A0"
-    ],
-    "tags": [
-      "Saltar a la soga",
-      "saltar"
-    ]
-  },
-  "soga": {
-    "codigos": [
-      "E086"
-    ],
-    "tags": [
-      "Saltar a la soga"
-    ]
-  },
   "salto": {
     "codigos": [
       "E5A1"
@@ -14417,98 +14517,12 @@
       "salvar"
     ]
   },
-  "san": {
-    "codigos": [
-      "E087",
-      "E088",
-      "E089"
-    ],
-    "tags": [
-      "San Juan",
-      "San Luis",
-      "San Martín"
-    ]
-  },
-  "juan": {
-    "codigos": [
-      "E087"
-    ],
-    "tags": [
-      "San Juan"
-    ]
-  },
-  "luis": {
-    "codigos": [
-      "E088"
-    ],
-    "tags": [
-      "San Luis"
-    ]
-  },
-  "martín": {
-    "codigos": [
-      "E089"
-    ],
-    "tags": [
-      "San Martín"
-    ]
-  },
   "sandía": {
     "codigos": [
       "E5A3"
     ],
     "tags": [
       "sandía"
-    ]
-  },
-  "sándwich": {
-    "codigos": [
-      "E5EC"
-    ],
-    "tags": [
-      "sándwich_emparedado"
-    ]
-  },
-  "emparedado": {
-    "codigos": [
-      "E5EC"
-    ],
-    "tags": [
-      "sándwich_emparedado"
-    ]
-  },
-  "santa": {
-    "codigos": [
-      "E08A",
-      "E08B"
-    ],
-    "tags": [
-      "Santa Cruz",
-      "Santa Fe"
-    ]
-  },
-  "fe": {
-    "codigos": [
-      "E08B"
-    ],
-    "tags": [
-      "Santa Fe"
-    ]
-  },
-  "santiago": {
-    "codigos": [
-      "E08C"
-    ],
-    "tags": [
-      "Santiago del Estero"
-    ]
-  },
-  "estero": {
-    "codigos": [
-      "E08C"
-    ],
-    "tags": [
-      "Santiago del Estero"
     ]
   },
   "sapo": {
@@ -14535,28 +14549,12 @@
       "sarampión_varicela"
     ]
   },
-  "sarmiento": {
-    "codigos": [
-      "E08D"
-    ],
-    "tags": [
-      "Sarmiento"
-    ]
-  },
   "sartén": {
     "codigos": [
       "E5A6"
     ],
     "tags": [
       "sartén"
-    ]
-  },
-  "satélite": {
-    "codigos": [
-      "E5A8"
-    ],
-    "tags": [
-      "satélite"
     ]
   },
   "satisfecho": {
@@ -14573,6 +14571,14 @@
     ],
     "tags": [
       "satisfecho_lleno"
+    ]
+  },
+  "satélite": {
+    "codigos": [
+      "E5A8"
+    ],
+    "tags": [
+      "satélite"
     ]
   },
   "seco": {
@@ -14617,12 +14623,12 @@
   },
   "segunda": {
     "codigos": [
-      "E5AD",
-      "E5AE"
+      "E5AE",
+      "E5AD"
     ],
     "tags": [
-      "segunda vez",
-      "segundo_segunda"
+      "segundo_segunda",
+      "segunda vez"
     ]
   },
   "segundo": {
@@ -14681,22 +14687,6 @@
     ],
     "tags": [
       "sentir_sentimiento"
-    ]
-  },
-  "señar": {
-    "codigos": [
-      "E5BA"
-    ],
-    "tags": [
-      "señar_hablar Lengua de Señas"
-    ]
-  },
-  "señora": {
-    "codigos": [
-      "E5BB"
-    ],
-    "tags": [
-      "señora"
     ]
   },
   "separado": {
@@ -14763,12 +14753,20 @@
       "setiembre"
     ]
   },
-  "sí": {
+  "señar": {
     "codigos": [
-      "E5ED"
+      "E5BA"
     ],
     "tags": [
-      "sí"
+      "señar_hablar Lengua de Señas"
+    ]
+  },
+  "señora": {
+    "codigos": [
+      "E5BB"
+    ],
+    "tags": [
+      "señora"
     ]
   },
   "sidra": {
@@ -14997,14 +14995,6 @@
       "sonreír"
     ]
   },
-  "soñar": {
-    "codigos": [
-      "E5D8"
-    ],
-    "tags": [
-      "soñar_sueño"
-    ]
-  },
   "sopa": {
     "codigos": [
       "E5D4"
@@ -15043,6 +15033,14 @@
     ],
     "tags": [
       "sorpresa"
+    ]
+  },
+  "soñar": {
+    "codigos": [
+      "E5D8"
+    ],
+    "tags": [
+      "soñar_sueño"
     ]
   },
   "suave": {
@@ -15093,14 +15091,6 @@
       "sucio_sucia"
     ]
   },
-  "sudáfrica": {
-    "codigos": [
-      "E08E"
-    ],
-    "tags": [
-      "Sudáfrica 2"
-    ]
-  },
   "sudar": {
     "codigos": [
       "E5DE"
@@ -15115,14 +15105,6 @@
     ],
     "tags": [
       "sudar_transpirar"
-    ]
-  },
-  "suecia": {
-    "codigos": [
-      "E08F"
-    ],
-    "tags": [
-      "Suecia 2"
     ]
   },
   "suegra": {
@@ -15163,14 +15145,6 @@
     ],
     "tags": [
       "sufrir"
-    ]
-  },
-  "suiza": {
-    "codigos": [
-      "E090"
-    ],
-    "tags": [
-      "Suiza"
     ]
   },
   "suma": {
@@ -15221,14 +15195,6 @@
       "surf_tabla"
     ]
   },
-  "surinam": {
-    "codigos": [
-      "E091"
-    ],
-    "tags": [
-      "Surinam 2"
-    ]
-  },
   "suspendido": {
     "codigos": [
       "E5E9"
@@ -15251,6 +15217,46 @@
     ],
     "tags": [
       "suspendido_suspendida_suspender"
+    ]
+  },
+  "sábado": {
+    "codigos": [
+      "E5EA"
+    ],
+    "tags": [
+      "sábado"
+    ]
+  },
+  "sábana": {
+    "codigos": [
+      "E5EB"
+    ],
+    "tags": [
+      "sábana"
+    ]
+  },
+  "sándwich": {
+    "codigos": [
+      "E5EC"
+    ],
+    "tags": [
+      "sándwich_emparedado"
+    ]
+  },
+  "emparedado": {
+    "codigos": [
+      "E5EC"
+    ],
+    "tags": [
+      "sándwich_emparedado"
+    ]
+  },
+  "sí": {
+    "codigos": [
+      "E5ED"
+    ],
+    "tags": [
+      "sí"
     ]
   },
   "tallarines": {
@@ -15343,14 +15349,6 @@
       "taxi"
     ]
   },
-  "té": {
-    "codigos": [
-      "E642"
-    ],
-    "tags": [
-      "té"
-    ]
-  },
   "teatro": {
     "codigos": [
       "E5F8"
@@ -15365,14 +15363,6 @@
     ],
     "tags": [
       "tejer"
-    ]
-  },
-  "teléfono": {
-    "codigos": [
-      "E5FE"
-    ],
-    "tags": [
-      "teléfono"
     ]
   },
   "telegrama": {
@@ -15397,6 +15387,14 @@
     ],
     "tags": [
       "televisión"
+    ]
+  },
+  "teléfono": {
+    "codigos": [
+      "E5FE"
+    ],
+    "tags": [
+      "teléfono"
     ]
   },
   "temperatura": {
@@ -15455,14 +15453,6 @@
       "tenis"
     ]
   },
-  "teñir": {
-    "codigos": [
-      "E60C"
-    ],
-    "tags": [
-      "teñir"
-    ]
-  },
   "tercero": {
     "codigos": [
       "E606"
@@ -15484,6 +15474,16 @@
       "E607"
     ],
     "tags": [
+      "terminal de ómnibus"
+    ]
+  },
+  "ómnibus": {
+    "codigos": [
+      "E69F",
+      "E607"
+    ],
+    "tags": [
+      "ómnibus",
       "terminal de ómnibus"
     ]
   },
@@ -15527,6 +15527,14 @@
       "testigos de Jehová"
     ]
   },
+  "teñir": {
+    "codigos": [
+      "E60C"
+    ],
+    "tags": [
+      "teñir"
+    ]
+  },
   "tiburón": {
     "codigos": [
       "E60D"
@@ -15541,38 +15549,6 @@
     ],
     "tags": [
       "tiempo"
-    ]
-  },
-  "islas": {
-    "codigos": [
-      "erra del Fuego"
-    ],
-    "tags": [
-      " Antártida Argentina e Islas del Atlántico Sur.svg"
-    ]
-  },
-  "atlántico": {
-    "codigos": [
-      "erra del Fuego"
-    ],
-    "tags": [
-      " Antártida Argentina e Islas del Atlántico Sur.svg"
-    ]
-  },
-  "svg": {
-    "codigos": [
-      "erra del Fuego"
-    ],
-    "tags": [
-      " Antártida Argentina e Islas del Atlántico Sur.svg"
-    ]
-  },
-  "tierra": {
-    "codigos": [
-      "E60F"
-    ],
-    "tags": [
-      "tierra_terreno"
     ]
   },
   "terreno": {
@@ -15621,22 +15597,6 @@
     ],
     "tags": [
       "tintura"
-    ]
-  },
-  "tío": {
-    "codigos": [
-      "E643"
-    ],
-    "tags": [
-      "tío_tía"
-    ]
-  },
-  "tía": {
-    "codigos": [
-      "E643"
-    ],
-    "tags": [
-      "tío_tía"
     ]
   },
   "tirabuzón": {
@@ -15857,14 +15817,6 @@
       "tranquilo_tranquila"
     ]
   },
-  "tránsito": {
-    "codigos": [
-      "E63F"
-    ],
-    "tags": [
-      "tránsito"
-    ]
-  },
   "transportador": {
     "codigos": [
       "E62C"
@@ -16041,36 +15993,12 @@
       "truco"
     ]
   },
-  "tú": {
+  "tránsito": {
     "codigos": [
-      "E645"
+      "E63F"
     ],
     "tags": [
-      "tú_vos_usted"
-    ]
-  },
-  "vos": {
-    "codigos": [
-      "E645"
-    ],
-    "tags": [
-      "tú_vos_usted"
-    ]
-  },
-  "usted": {
-    "codigos": [
-      "E645"
-    ],
-    "tags": [
-      "tú_vos_usted"
-    ]
-  },
-  "tucumán": {
-    "codigos": [
-      "E093"
-    ],
-    "tags": [
-      "Tucumán"
+      "tránsito"
     ]
   },
   "tulipán": {
@@ -16079,32 +16007,6 @@
     ],
     "tags": [
       "tulipán"
-    ]
-  },
-  "túnel": {
-    "codigos": [
-      "E646"
-    ],
-    "tags": [
-      "túnel"
-    ]
-  },
-  "túnez": {
-    "codigos": [
-      "E096"
-    ],
-    "tags": [
-      "Túnez 2"
-    ]
-  },
-  "turquía": {
-    "codigos": [
-      "E094",
-      "E095"
-    ],
-    "tags": [
-      "Turquía 2",
-      "Turquía"
     ]
   },
   "tuyo": {
@@ -16139,12 +16041,60 @@
       "tuyo_tuya_suyo_suya"
     ]
   },
-  "ucrania": {
+  "té": {
     "codigos": [
-      "E097"
+      "E642"
     ],
     "tags": [
-      "Ucrania 2"
+      "té"
+    ]
+  },
+  "tío": {
+    "codigos": [
+      "E643"
+    ],
+    "tags": [
+      "tío_tía"
+    ]
+  },
+  "tía": {
+    "codigos": [
+      "E643"
+    ],
+    "tags": [
+      "tío_tía"
+    ]
+  },
+  "tú": {
+    "codigos": [
+      "E645"
+    ],
+    "tags": [
+      "tú_vos_usted"
+    ]
+  },
+  "vos": {
+    "codigos": [
+      "E645"
+    ],
+    "tags": [
+      "tú_vos_usted"
+    ]
+  },
+  "usted": {
+    "codigos": [
+      "E645"
+    ],
+    "tags": [
+      "tú_vos_usted"
+    ]
+  },
+  "túnel": {
+    "codigos": [
+      "E646"
+    ],
+    "tags": [
+      "túnel"
     ]
   },
   "ufa": {
@@ -16153,30 +16103,6 @@
     ],
     "tags": [
       "ufa"
-    ]
-  },
-  "último": {
-    "codigos": [
-      "E6A0"
-    ],
-    "tags": [
-      "último"
-    ]
-  },
-  "único": {
-    "codigos": [
-      "E6A1"
-    ],
-    "tags": [
-      "único_única"
-    ]
-  },
-  "única": {
-    "codigos": [
-      "E6A1"
-    ],
-    "tags": [
-      "único_única"
     ]
   },
   "unidad": {
@@ -16203,6 +16129,14 @@
       "uniforme de colegio"
     ]
   },
+  "universidad": {
+    "codigos": [
+      "E64A"
+    ],
+    "tags": [
+      "universidad"
+    ]
+  },
   "unión": {
     "codigos": [
       "E64B"
@@ -16219,30 +16153,12 @@
       "unión_unificar"
     ]
   },
-  "universidad": {
-    "codigos": [
-      "E64A"
-    ],
-    "tags": [
-      "universidad"
-    ]
-  },
   "untar": {
     "codigos": [
       "E64D"
     ],
     "tags": [
       "untar_manteca"
-    ]
-  },
-  "uruguay": {
-    "codigos": [
-      "E098",
-      "E099"
-    ],
-    "tags": [
-      "Uruguay 2",
-      "Uruguay"
     ]
   },
   "ustedes": {
@@ -16429,14 +16345,6 @@
       "vender"
     ]
   },
-  "venezuela": {
-    "codigos": [
-      "E09A"
-    ],
-    "tags": [
-      "Venezuela 2"
-    ]
-  },
   "vengar": {
     "codigos": [
       "E661"
@@ -16471,12 +16379,12 @@
   },
   "ventilador": {
     "codigos": [
-      "E664",
-      "E665"
+      "E665",
+      "E664"
     ],
     "tags": [
-      "ventilador de techo",
-      "ventilador"
+      "ventilador",
+      "ventilador de techo"
     ]
   },
   "ver": {
@@ -16581,22 +16489,6 @@
     ],
     "tags": [
       "viajar_turismo"
-    ]
-  },
-  "víbora": {
-    "codigos": [
-      "E687"
-    ],
-    "tags": [
-      "víbora_serpiente"
-    ]
-  },
-  "serpiente": {
-    "codigos": [
-      "E687"
-    ],
-    "tags": [
-      "víbora_serpiente"
     ]
   },
   "vicedirector": {
@@ -16715,22 +16607,6 @@
       "violín"
     ]
   },
-  "virgen": {
-    "codigos": [
-      "E09B"
-    ],
-    "tags": [
-      "Virgen (María)"
-    ]
-  },
-  "maría": {
-    "codigos": [
-      "E09B"
-    ],
-    "tags": [
-      "Virgen (María)"
-    ]
-  },
   "visita": {
     "codigos": [
       "E67D"
@@ -16787,14 +16663,6 @@
       "volcán"
     ]
   },
-  "vóleibol": {
-    "codigos": [
-      "E688"
-    ],
-    "tags": [
-      "vóleibol"
-    ]
-  },
   "volver": {
     "codigos": [
       "E682"
@@ -16843,12 +16711,28 @@
       "vulva"
     ]
   },
-  "washington": {
+  "víbora": {
     "codigos": [
-      "E09C"
+      "E687"
     ],
     "tags": [
-      "Washington"
+      "víbora_serpiente"
+    ]
+  },
+  "serpiente": {
+    "codigos": [
+      "E687"
+    ],
+    "tags": [
+      "víbora_serpiente"
+    ]
+  },
+  "vóleibol": {
+    "codigos": [
+      "E688"
+    ],
+    "tags": [
+      "vóleibol"
     ]
   },
   "whisky": {
@@ -16889,24 +16773,6 @@
     ],
     "tags": [
       "yudo"
-    ]
-  },
-  "yugoslavia": {
-    "codigos": [
-      "E09D",
-      "E09E"
-    ],
-    "tags": [
-      "Yugoslavia 2",
-      "Yugoslavia"
-    ]
-  },
-  "zambia": {
-    "codigos": [
-      "E09F"
-    ],
-    "tags": [
-      "Zambia 2"
     ]
   },
   "zambullirse": {
@@ -16971,6 +16837,136 @@
     ],
     "tags": [
       "zorro_lobo"
+    ]
+  },
+  "áfrica": {
+    "codigos": [
+      "E697",
+      "E696"
+    ],
+    "tags": [
+      "África",
+      "África 2"
+    ]
+  },
+  "águila": {
+    "codigos": [
+      "E698"
+    ],
+    "tags": [
+      "águila"
+    ]
+  },
+  "álamo": {
+    "codigos": [
+      "E699"
+    ],
+    "tags": [
+      "álamo"
+    ]
+  },
+  "árbitro": {
+    "codigos": [
+      "E69A"
+    ],
+    "tags": [
+      "árbitro"
+    ]
+  },
+  "árbol": {
+    "codigos": [
+      "E69B"
+    ],
+    "tags": [
+      "árbol"
+    ]
+  },
+  "él": {
+    "codigos": [
+      "E69C"
+    ],
+    "tags": [
+      "él_ella"
+    ]
+  },
+  "ella": {
+    "codigos": [
+      "E69C"
+    ],
+    "tags": [
+      "él_ella"
+    ]
+  },
+  "ñandú": {
+    "codigos": [
+      "E69D"
+    ],
+    "tags": [
+      "ñandú_avestruz"
+    ]
+  },
+  "avestruz": {
+    "codigos": [
+      "E69D"
+    ],
+    "tags": [
+      "ñandú_avestruz"
+    ]
+  },
+  "ñoquis": {
+    "codigos": [
+      "E69E"
+    ],
+    "tags": [
+      "ñoquis"
+    ]
+  },
+  "último": {
+    "codigos": [
+      "E6A0"
+    ],
+    "tags": [
+      "último"
+    ]
+  },
+  "único": {
+    "codigos": [
+      "E6A1"
+    ],
+    "tags": [
+      "único_única"
+    ]
+  },
+  "única": {
+    "codigos": [
+      "E6A1"
+    ],
+    "tags": [
+      "único_única"
+    ]
+  },
+  "apretarse": {
+    "codigos": [
+      "E6A2"
+    ],
+    "tags": [
+      "“apretarse el cinturón”"
+    ]
+  },
+  "mano": {
+    "codigos": [
+      "E6A3"
+    ],
+    "tags": [
+      "“mano a mano”_“a mano”"
+    ]
+  },
+  "parada": {
+    "codigos": [
+      "E6A4"
+    ],
+    "tags": [
+      "“nariz parada”"
     ]
   }
 }

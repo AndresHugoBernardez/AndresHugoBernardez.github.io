@@ -1,26 +1,292 @@
 {
-  "apretarse el cinturón": {
+  "américa central": {
     "codigos": [
-      "E6A2"
+      "E003"
     ],
     "tags": [
-      "apretarse el cinturón"
+      "América Central 2"
     ]
   },
-  "mano a mano_a mano": {
+  "américa latina": {
     "codigos": [
-      "E6A3"
+      "E004"
     ],
     "tags": [
-      "mano a mano_a mano"
+      "América Latina 2"
     ]
   },
-  "nariz parada": {
+  "américa del norte": {
     "codigos": [
-      "E6A4"
+      "E005"
     ],
     "tags": [
-      "nariz parada"
+      "América del Norte 2"
+    ]
+  },
+  "américa del sur": {
+    "codigos": [
+      "E006"
+    ],
+    "tags": [
+      "América del Sur 2"
+    ]
+  },
+  "américa del sur_sudamérica": {
+    "codigos": [
+      "E007"
+    ],
+    "tags": [
+      "América del Sur_Sudamérica"
+    ]
+  },
+  "antártida argentina": {
+    "codigos": [
+      "E009"
+    ],
+    "tags": [
+      "Antártida Argentina"
+    ]
+  },
+  "buenos aires": {
+    "codigos": [
+      "E019"
+    ],
+    "tags": [
+      "Buenos Aires"
+    ]
+  },
+  "capital federal_buenos aires": {
+    "codigos": [
+      "E01F"
+    ],
+    "tags": [
+      "Capital Federal_Buenos Aires"
+    ]
+  },
+  "cerro catedral": {
+    "codigos": [
+      "E023"
+    ],
+    "tags": [
+      "Cerro Catedral"
+    ]
+  },
+  "ciencias naturales": {
+    "codigos": [
+      "E02B"
+    ],
+    "tags": [
+      "Ciencias naturales"
+    ]
+  },
+  "costa rica": {
+    "codigos": [
+      "E030"
+    ],
+    "tags": [
+      "Costa Rica 2"
+    ]
+  },
+  "el bolsón": {
+    "codigos": [
+      "E036"
+    ],
+    "tags": [
+      "El Bolsón"
+    ]
+  },
+  "el salvador": {
+    "codigos": [
+      "E037"
+    ],
+    "tags": [
+      "El Salvador 2"
+    ]
+  },
+  "entre ríos": {
+    "codigos": [
+      "E038"
+    ],
+    "tags": [
+      "Entre Ríos"
+    ]
+  },
+  "estados unidos": {
+    "codigos": [
+      "E03E",
+      "E03D"
+    ],
+    "tags": [
+      "Estados Unidos",
+      "Estados Unidos 2"
+    ]
+  },
+  "gran bretaña": {
+    "codigos": [
+      "E046"
+    ],
+    "tags": [
+      "Gran Bretaña"
+    ]
+  },
+  "la pampa": {
+    "codigos": [
+      "E05E"
+    ],
+    "tags": [
+      "La Pampa"
+    ]
+  },
+  "la plata": {
+    "codigos": [
+      "E05F"
+    ],
+    "tags": [
+      "La Plata"
+    ]
+  },
+  "la rioja": {
+    "codigos": [
+      "E060"
+    ],
+    "tags": [
+      "La Rioja"
+    ]
+  },
+  "mar del plata": {
+    "codigos": [
+      "E062"
+    ],
+    "tags": [
+      "Mar del Plata"
+    ]
+  },
+  "nueva york": {
+    "codigos": [
+      "E06F"
+    ],
+    "tags": [
+      "Nueva York"
+    ]
+  },
+  "nueva zelanda": {
+    "codigos": [
+      "E070"
+    ],
+    "tags": [
+      "Nueva Zelanda 2"
+    ]
+  },
+  "pastor protestante": {
+    "codigos": [
+      "E075"
+    ],
+    "tags": [
+      "Pastor protestante"
+    ]
+  },
+  "puerto rico": {
+    "codigos": [
+      "E07C"
+    ],
+    "tags": [
+      "Puerto Rico 2"
+    ]
+  },
+  "república dominicana": {
+    "codigos": [
+      "E07D"
+    ],
+    "tags": [
+      "República Dominicana 2"
+    ]
+  },
+  "river plate": {
+    "codigos": [
+      "E07F"
+    ],
+    "tags": [
+      "River Plate"
+    ]
+  },
+  "río negro": {
+    "codigos": [
+      "E084"
+    ],
+    "tags": [
+      "Río Negro"
+    ]
+  },
+  "saltar a la soga": {
+    "codigos": [
+      "E086"
+    ],
+    "tags": [
+      "Saltar a la soga"
+    ]
+  },
+  "san juan": {
+    "codigos": [
+      "E087"
+    ],
+    "tags": [
+      "San Juan"
+    ]
+  },
+  "san luis": {
+    "codigos": [
+      "E088"
+    ],
+    "tags": [
+      "San Luis"
+    ]
+  },
+  "san martín": {
+    "codigos": [
+      "E089"
+    ],
+    "tags": [
+      "San Martín"
+    ]
+  },
+  "santa cruz": {
+    "codigos": [
+      "E08A"
+    ],
+    "tags": [
+      "Santa Cruz"
+    ]
+  },
+  "santa fe": {
+    "codigos": [
+      "E08B"
+    ],
+    "tags": [
+      "Santa Fe"
+    ]
+  },
+  "santiago del estero": {
+    "codigos": [
+      "E08C"
+    ],
+    "tags": [
+      "Santiago del Estero"
+    ]
+  },
+  "tierra del fuego, antártida argentina e islas del atlántico sur": {
+    "codigos": [
+      "E092"
+    ],
+    "tags": [
+      "Tierra del Fuego, Antártida Argentina e Islas del Atlántico Sur"
+    ]
+  },
+  "virgen (maría)": {
+    "codigos": [
+      "E09B"
+    ],
+    "tags": [
+      "Virgen (María)"
     ]
   },
   "a veces": {
@@ -55,54 +321,6 @@
       "agua nieve"
     ]
   },
-  "américa central": {
-    "codigos": [
-      "E003"
-    ],
-    "tags": [
-      "América Central 2"
-    ]
-  },
-  "américa del norte": {
-    "codigos": [
-      "E005"
-    ],
-    "tags": [
-      "América del Norte 2"
-    ]
-  },
-  "américa del sur": {
-    "codigos": [
-      "E006"
-    ],
-    "tags": [
-      "América del Sur 2"
-    ]
-  },
-  "américa del sur_sudamérica": {
-    "codigos": [
-      "E007"
-    ],
-    "tags": [
-      "América del Sur_Sudamérica"
-    ]
-  },
-  "américa latina": {
-    "codigos": [
-      "E004"
-    ],
-    "tags": [
-      "América Latina 2"
-    ]
-  },
-  "antártida argentina": {
-    "codigos": [
-      "E009"
-    ],
-    "tags": [
-      "Antártida Argentina"
-    ]
-  },
   "antena de techo": {
     "codigos": [
       "E101"
@@ -119,14 +337,6 @@
       "antes de ayer_anteayer"
     ]
   },
-  "año pasado": {
-    "codigos": [
-      "E149"
-    ],
-    "tags": [
-      "año pasado"
-    ]
-  },
   "aplaudir (lengua de señas)": {
     "codigos": [
       "E10C"
@@ -141,6 +351,14 @@
     ],
     "tags": [
       "aproximadamente_más o menos"
+    ]
+  },
+  "año pasado": {
+    "codigos": [
+      "E149"
+    ],
+    "tags": [
+      "año pasado"
     ]
   },
   "banda elástica": {
@@ -175,14 +393,6 @@
       "broncear_tomar sol"
     ]
   },
-  "buenos aires": {
-    "codigos": [
-      "E019"
-    ],
-    "tags": [
-      "Buenos Aires"
-    ]
-  },
   "cabalgar_montar a caballo": {
     "codigos": [
       "E19B"
@@ -205,14 +415,6 @@
     ],
     "tags": [
       "cambio de dinero"
-    ]
-  },
-  "capital federal_buenos aires": {
-    "codigos": [
-      "E01F"
-    ],
-    "tags": [
-      "Capital Federal_Buenos Aires"
     ]
   },
   "capitán del equipo": {
@@ -255,28 +457,12 @@
       "cerrar con llave"
     ]
   },
-  "cerro catedral": {
-    "codigos": [
-      "E023"
-    ],
-    "tags": [
-      "Cerro Catedral"
-    ]
-  },
   "chaqueta amarilla": {
     "codigos": [
       "E1EC"
     ],
     "tags": [
       "chaqueta amarilla"
-    ]
-  },
-  "ciencias naturales": {
-    "codigos": [
-      "E02B"
-    ],
-    "tags": [
-      "Ciencias naturales"
     ]
   },
   "ciento diez": {
@@ -319,14 +505,6 @@
       "como quieras"
     ]
   },
-  "cómo te llamás_cómo se llama": {
-    "codigos": [
-      "E274"
-    ],
-    "tags": [
-      "cómo te llamás_cómo se llama"
-    ]
-  },
   "contestador telefónico": {
     "codigos": [
       "E23C"
@@ -351,14 +529,6 @@
       "corbata moñito"
     ]
   },
-  "costa rica": {
-    "codigos": [
-      "E030"
-    ],
-    "tags": [
-      "Costa Rica 2"
-    ]
-  },
   "cremallera_cierre relámpago": {
     "codigos": [
       "E259"
@@ -373,6 +543,14 @@
     ],
     "tags": [
       "cruz roja"
+    ]
+  },
+  "cómo te llamás_cómo se llama": {
+    "codigos": [
+      "E274"
+    ],
+    "tags": [
+      "cómo te llamás_cómo se llama"
     ]
   },
   "delante_delante de": {
@@ -447,36 +625,12 @@
       "disculpas_pedir perdón"
     ]
   },
-  "el bolsón": {
-    "codigos": [
-      "E036"
-    ],
-    "tags": [
-      "El Bolsón"
-    ]
-  },
-  "el salvador": {
-    "codigos": [
-      "E037"
-    ],
-    "tags": [
-      "El Salvador 2"
-    ]
-  },
   "enriquecer_hacer plata": {
     "codigos": [
       "E302"
     ],
     "tags": [
       "enriquecer_hacer plata"
-    ]
-  },
-  "entre ríos": {
-    "codigos": [
-      "E038"
-    ],
-    "tags": [
-      "Entre Ríos"
     ]
   },
   "escuela primaria": {
@@ -493,16 +647,6 @@
     ],
     "tags": [
       "escuela secundaria"
-    ]
-  },
-  "estados unidos": {
-    "codigos": [
-      "E03D",
-      "E03E"
-    ],
-    "tags": [
-      "Estados Unidos 2",
-      "Estados Unidos"
     ]
   },
   "estatua de la libertad": {
@@ -553,14 +697,6 @@
       "goma de borrar"
     ]
   },
-  "gran bretaña": {
-    "codigos": [
-      "E046"
-    ],
-    "tags": [
-      "Gran Bretaña"
-    ]
-  },
   "hace poco": {
     "codigos": [
       "E390"
@@ -599,30 +735,6 @@
     ],
     "tags": [
       "juegos olímpicos_olimpíadas"
-    ]
-  },
-  "la pampa": {
-    "codigos": [
-      "E05E"
-    ],
-    "tags": [
-      "La Pampa"
-    ]
-  },
-  "la plata": {
-    "codigos": [
-      "E05F"
-    ],
-    "tags": [
-      "La Plata"
-    ]
-  },
-  "la rioja": {
-    "codigos": [
-      "E060"
-    ],
-    "tags": [
-      "La Rioja"
     ]
   },
   "lavar piso": {
@@ -705,6 +817,22 @@
       "lobo marino"
     ]
   },
+  "medusa_agua viva": {
+    "codigos": [
+      "E43F"
+    ],
+    "tags": [
+      "medusa_agua viva"
+    ]
+  },
+  "mongólico_síndrome de down": {
+    "codigos": [
+      "E461"
+    ],
+    "tags": [
+      "mongólico_síndrome de Down"
+    ]
+  },
   "máquina de coser": {
     "codigos": [
       "E476"
@@ -721,36 +849,12 @@
       "máquina de escribir"
     ]
   },
-  "mar del plata": {
-    "codigos": [
-      "E062"
-    ],
-    "tags": [
-      "Mar del Plata"
-    ]
-  },
-  "medusa_agua viva": {
-    "codigos": [
-      "E43F"
-    ],
-    "tags": [
-      "medusa_agua viva"
-    ]
-  },
   "mío_mía_a mí": {
     "codigos": [
       "E47C"
     ],
     "tags": [
       "mío_mía_a mí"
-    ]
-  },
-  "mongólico_síndrome de down": {
-    "codigos": [
-      "E461"
-    ],
-    "tags": [
-      "mongólico_síndrome de Down"
     ]
   },
   "no creer_increíble": {
@@ -767,22 +871,6 @@
     ],
     "tags": [
       "no haber_no tener"
-    ]
-  },
-  "nueva york": {
-    "codigos": [
-      "E06F"
-    ],
-    "tags": [
-      "Nueva York"
-    ]
-  },
-  "nueva zelanda": {
-    "codigos": [
-      "E070"
-    ],
-    "tags": [
-      "Nueva Zelanda 2"
     ]
   },
   "papas fritas": {
@@ -807,14 +895,6 @@
     ],
     "tags": [
       "parece_parecer_más o menos"
-    ]
-  },
-  "pastor protestante": {
-    "codigos": [
-      "E075"
-    ],
-    "tags": [
-      "Pastor protestante"
     ]
   },
   "pavo real": {
@@ -881,14 +961,6 @@
       "primera vez"
     ]
   },
-  "puerto rico": {
-    "codigos": [
-      "E07C"
-    ],
-    "tags": [
-      "Puerto Rico 2"
-    ]
-  },
   "qué te importa": {
     "codigos": [
       "E557"
@@ -919,86 +991,6 @@
     ],
     "tags": [
       "repetir_otra vez"
-    ]
-  },
-  "república dominicana": {
-    "codigos": [
-      "E07D"
-    ],
-    "tags": [
-      "República Dominicana 2"
-    ]
-  },
-  "río negro": {
-    "codigos": [
-      "E084"
-    ],
-    "tags": [
-      "Río Negro"
-    ]
-  },
-  "river plate": {
-    "codigos": [
-      "E07F"
-    ],
-    "tags": [
-      "River Plate"
-    ]
-  },
-  "saltar a la soga": {
-    "codigos": [
-      "E086"
-    ],
-    "tags": [
-      "Saltar a la soga"
-    ]
-  },
-  "san juan": {
-    "codigos": [
-      "E087"
-    ],
-    "tags": [
-      "San Juan"
-    ]
-  },
-  "san luis": {
-    "codigos": [
-      "E088"
-    ],
-    "tags": [
-      "San Luis"
-    ]
-  },
-  "san martín": {
-    "codigos": [
-      "E089"
-    ],
-    "tags": [
-      "San Martín"
-    ]
-  },
-  "santa cruz": {
-    "codigos": [
-      "E08A"
-    ],
-    "tags": [
-      "Santa Cruz"
-    ]
-  },
-  "santa fe": {
-    "codigos": [
-      "E08B"
-    ],
-    "tags": [
-      "Santa Fe"
-    ]
-  },
-  "santiago del estero": {
-    "codigos": [
-      "E08C"
-    ],
-    "tags": [
-      "Santiago del Estero"
     ]
   },
   "segunda vez": {
@@ -1065,14 +1057,6 @@
       "testigos de Jehová"
     ]
   },
-  "antártida argentina e islas del atlántico sur.svg": {
-    "codigos": [
-      "erra del Fuego"
-    ],
-    "tags": [
-      " Antártida Argentina e Islas del Atlántico Sur.svg"
-    ]
-  },
   "toda la noche": {
     "codigos": [
       "E61C"
@@ -1121,12 +1105,28 @@
       "video cable"
     ]
   },
-  "virgen (maría)": {
+  "“apretarse el cinturón”": {
     "codigos": [
-      "E09B"
+      "E6A2"
     ],
     "tags": [
-      "Virgen (María)"
+      "“apretarse el cinturón”"
+    ]
+  },
+  "“mano a mano”_“a mano”": {
+    "codigos": [
+      "E6A3"
+    ],
+    "tags": [
+      "“mano a mano”_“a mano”"
+    ]
+  },
+  "“nariz parada”": {
+    "codigos": [
+      "E6A4"
+    ],
+    "tags": [
+      "“nariz parada”"
     ]
   }
 }
