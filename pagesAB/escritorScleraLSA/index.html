@@ -767,7 +767,8 @@
 
             
             text = document.getElementById('textInput').value;
-            output.innerHTML= text.replaceAll(/\bch\b/gi,"Ç");
+            let stringCH="ç"
+            output.innerHTML= text.replaceAll("ch",stringCH).replaceAll("Ch",stringCH).replaceAll("CH",stringCH);
 
 
         }
