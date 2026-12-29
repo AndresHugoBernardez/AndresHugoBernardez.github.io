@@ -305,7 +305,7 @@
         .sclera-picto-box {
             font-family: 'ScleraPictogramFont', sans-serif;
             font-size: 4rem;
-            color: #4338ca;
+            color: #4338ca;/* #545455;*/
             height: 3.5rem;
             display: flex;
             align-items: center;
@@ -495,7 +495,7 @@
 
         //Agregar pictograma en posicion
 
-        function agregarPictograma(i,token,options, optionTitles,fin,container){
+        function agregarPictograma(i,token,textColor,options, optionTitles,fin,container){
 
 
 
@@ -509,6 +509,8 @@
                     const labelBox = document.createElement('span');
                     labelBox.className = 'picto-label';
                     labelBox.textContent = token;
+
+                    
 
                     let activeChar =token; 
                     if (options.length  > 0) {
@@ -524,6 +526,8 @@
 
                     pictoBox.textContent = activeChar;
                     pictoBox.title = activeTitle;
+                    pictoBox.style.color=textColor;
+                    labelBox.title =token;
                     labelBox.textContent+="("+activeTitle+")";
 
                     wrapper.appendChild(pictoBox);
@@ -538,13 +542,14 @@
                             const optBtn = document.createElement('button');
                             optBtn.className = 'opt-btn';
                             optBtn.textContent = String.fromCodePoint(parseInt(opt, 16));
-                            optBtn.title = "Seleccionar"
+                            optBtn.title = "Seleccionar";
+
                             optBtn.onclick = (e) => {
                                 e.stopPropagation();
                                 pictoBox.textContent = optBtn.textContent;
                                 pictoBox.title = optionTitles[p] || '' ;
                                 pictoBox.value=p;
-                                 labelBox.textContent=optionTitles[p];
+                                 labelBox.textContent=labelBox.title+"("+optionTitles[p]+")";
                             };
                             dropdown.appendChild(optBtn);
 
@@ -589,7 +594,7 @@
 
        //Agregar pictograma en posicion
 
-        function sclera_agregarPictograma(i,token,options, optionTitles,fin,container){
+        function sclera_agregarPictograma(i,token,textColor,options, optionTitles,fin,container){
 
 
 
@@ -608,7 +613,9 @@
 
                     pictoBox.textContent = activeChar;
                     pictoBox.title = activeTitle;
+                    pictoBox.style.color=textColor;
                     labelBox.textContent+="("+activeTitle+")";
+                    labelBox.title=token;
 
                     wrapper.appendChild(pictoBox);
                     wrapper.appendChild(labelBox);
@@ -628,7 +635,7 @@
                                 pictoBox.textContent = optBtn.textContent;
                                 pictoBox.title = optionTitles[p] || '' ;
                                 pictoBox.value=p;
-                                labelBox.textContent=optionTitles[p];
+                                labelBox.textContent=labelBox.title+"("+optionTitles[p]+")";
                             };
                             dropdown.appendChild(optBtn);
 
@@ -969,6 +976,7 @@
 
                     while (i < newOrder.length) {
 
+                        textColor= "#4338ca";/* #545455;*/
 
                         logCadena+= (i==0?"":" ")+newOrder[i].palabra+":"+newOrder[i].status;
                         //console.log(newOrder[i].palabra+":"+newOrder[i].status+"_")
@@ -1100,7 +1108,7 @@
 
 
 
-                                                            newOrder[iniS].element=agregarPictograma(position,cadena,options, optionTitles,fin,container);
+                                                            newOrder[iniS].element=agregarPictograma(position,cadena,textColor,options, optionTitles,fin,container);
                                                         
                                                             newOrder[iniS].caracter=options[0];
                                                             newOrder[iniS].tag=optionTitles[0];
@@ -1157,6 +1165,7 @@
 
                                 // Buscar en sinónimos si no está en el mapa principal
                                 if (options.length === 0){
+                                    textColor= "#545455";
                                     if (DictionaryData[cleanToken] ){
                                         let sinonimos = DictionaryData[cleanToken].synonyms ||"";
                                         let synonymsWords = sinonimos.split(',').map(p => p.trim());
@@ -1205,7 +1214,7 @@
 
                                 if(i+1>=newOrder.length) fin=false;
 
-                                newOrder[i].element = agregarPictograma(position,token,options, optionTitles,fin,container);
+                                newOrder[i].element = agregarPictograma(position,token,textColor,options, optionTitles,fin,container);
 
                                 if(options.length>0){
                                     newOrder[i].caracter=options[0];
@@ -1450,6 +1459,8 @@
 
                     while (i < newOrder.length) {
 
+                        let textColor= "#4338ca";/* #545455;*/
+
 
                         sclera_logCadena+= (i==0?"":" ")+newOrder[i].palabra+":"+newOrder[i].status;
                         //console.log(newOrder[i].palabra+":"+newOrder[i].status+"_")
@@ -1581,7 +1592,7 @@
 
 
 
-                                                            newOrder[iniS].element=sclera_agregarPictograma(position,cadena,options, optionTitles,fin,container);
+                                                            newOrder[iniS].element=sclera_agregarPictograma(position,cadena,textColor,options, optionTitles,fin,container);
                                                         
                                                             newOrder[iniS].caracter=options[0];
                                                             newOrder[iniS].tag=optionTitles[0];
@@ -1638,6 +1649,9 @@
 
                                 // Buscar en sinónimos si no está en el mapa principal
                                 if (options.length === 0){
+                                     textColor= "#545455";
+
+
                                     if (DictionaryData[cleanToken] ){
                                         let sinonimos = DictionaryData[cleanToken].synonyms ||"";
                                         let synonymsWords = sinonimos.split(',').map(p => p.trim());
@@ -1686,7 +1700,7 @@
 
                                 if(i+1>=newOrder.length) fin=false;
 
-                                newOrder[i].element = sclera_agregarPictograma(position,token,options, optionTitles,fin,container);
+                                newOrder[i].element = sclera_agregarPictograma(position,token,textColor,options, optionTitles,fin,container);
 
                                 if(options.length>0){
                                     newOrder[i].caracter=options[0];
